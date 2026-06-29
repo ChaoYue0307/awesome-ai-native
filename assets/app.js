@@ -22,14 +22,14 @@
   const I18N = {
     en: {
       eyebrow: "Awesome List", browse: "Browse resources", github: "Star on GitHub",
-      resources: "Resources", categories: "Categories", links: "Verified links",
+      resources: "Resources", categories: "Categories",
       searchPlaceholder: "Search 97 resources, authors, topics…",
       whatTitle: 'What is "AI Native"?', empty: "No resources match your search.",
       footer: "Released under CC0 · Generated from data/resources.json", contribute: "Contribute",
     },
     zh: {
       eyebrow: "精选清单", browse: "浏览资源", github: "去 GitHub 点星",
-      resources: "条资源", categories: "个分类", links: "条已验证链接",
+      resources: "条资源", categories: "个分类",
       searchPlaceholder: "搜索 97 条资源、作者、主题…",
       whatTitle: '什么是 "AI Native"?', empty: "没有匹配的资源。",
       footer: "以 CC0 发布 · 由 data/resources.json 生成", contribute: "参与贡献",
@@ -99,7 +99,6 @@
       <div class="stats">
         <div class="stat"><div class="num">${total}</div><div class="lbl">${esc(t("resources"))}</div></div>
         <div class="stat"><div class="num">${DATA.categories.length}</div><div class="lbl">${esc(t("categories"))}</div></div>
-        <div class="stat"><div class="num">100%</div><div class="lbl">${esc(t("links"))}</div></div>
       </div>
       <div class="explain">
         <div>
