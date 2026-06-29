@@ -24,14 +24,14 @@
       eyebrow: "Awesome List", browse: "Browse resources", github: "Star on GitHub",
       resources: "Resources", categories: "Categories",
       searchPlaceholder: "Search 97 resources, authors, topics…",
-      whatTitle: 'What is "AI Native"?', empty: "No resources match your search.",
+      whatTitle: "What is AI Native?", empty: "No resources match your search.",
       footer: "Released under CC0 · Generated from data/resources.json", contribute: "Contribute",
     },
     zh: {
       eyebrow: "精选清单", browse: "浏览资源", github: "去 GitHub 点星",
       resources: "条资源", categories: "个分类",
       searchPlaceholder: "搜索 97 条资源、作者、主题…",
-      whatTitle: '什么是 "AI Native"?', empty: "没有匹配的资源。",
+      whatTitle: "什么是 AI Native?", empty: "没有匹配的资源。",
       footer: "以 CC0 发布 · 由 data/resources.json 生成", contribute: "参与贡献",
     },
   };
@@ -49,6 +49,8 @@
   const catName = (c) => (lang === "zh" && c.name_zh ? c.name_zh : c.name);
   const catDesc = (c) => (lang === "zh" && c.description_zh ? c.description_zh : c.description);
   const entryNote = (e) => (lang === "zh" && e.note_zh ? e.note_zh : e.note);
+  const groups = DATA.meta.groups || [];
+  const groupName = (id) => { const g = groups.find((x) => x.id === id); return g ? (lang === "zh" && g.name_zh ? g.name_zh : g.name) : ""; };
 
   const total = DATA.categories.reduce((n, c) => n + c.entries.length, 0);
   I18N.en.searchPlaceholder = `Search ${total} resources, authors, topics…`;
@@ -119,8 +121,13 @@
     const chips = $("#chips");
     nav.innerHTML = "";
     chips.innerHTML = "";
+    let lastGroup = null;
     DATA.categories.forEach((c, i) => {
       const color = colorOf(c, i);
+      if (c.group && c.group !== lastGroup) {
+        nav.appendChild(el("div", "side-group", esc(groupName(c.group))));
+        lastGroup = c.group;
+      }
       const link = el("a", "side-link", `<span class="se">${c.emoji}</span><span class="sn">${esc(catName(c))}</span><span class="sc">${c.entries.length}</span>`);
       link.href = "#" + c.id;
       link.style.setProperty("--cat", color);
@@ -157,10 +164,15 @@
     const main = $("#cats");
     main.innerHTML = "";
     let shown = 0;
+    let lastGroup = null;
     DATA.categories.forEach((c, i) => {
       const entries = c.entries.filter((e) => matches(e, c));
       if (!entries.length) return;
       shown += entries.length;
+      if (c.group && c.group !== lastGroup) {
+        main.appendChild(el("div", "group-head", `<span class="gtitle">${esc(groupName(c.group))}</span>`));
+        lastGroup = c.group;
+      }
       const sec = el("section", "cat");
       sec.id = c.id;
       sec.style.setProperty("--cat", colorOf(c, i));

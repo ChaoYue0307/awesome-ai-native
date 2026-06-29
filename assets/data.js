@@ -7,6 +7,38 @@ window.AAN_DATA = {
     "repo": "https://github.com/ChaoYue0307/awesome-ai-native",
     "intro": "**AI Native** describes products, systems, and organizations designed from the ground up around AI — especially large language models — as a **core building block** rather than a bolt-on feature.",
     "intro_zh": "**AI Native** 指从底层就把 AI(尤其是大语言模型)当作**核心构建模块**来设计的产品、系统与组织,而不是事后加上去的功能点缀。",
+    "groups": [
+      {
+        "id": "concepts",
+        "name": "Concepts & Theory",
+        "name_zh": "概念与理论"
+      },
+      {
+        "id": "build",
+        "name": "Building Blocks",
+        "name_zh": "构建模块"
+      },
+      {
+        "id": "quality",
+        "name": "Quality & Operations",
+        "name_zh": "质量与运维"
+      },
+      {
+        "id": "stack",
+        "name": "Models & Tooling",
+        "name_zh": "模型与工具"
+      },
+      {
+        "id": "practice",
+        "name": "Practice & Products",
+        "name_zh": "实践与产品"
+      },
+      {
+        "id": "reference",
+        "name": "Reference & Community",
+        "name_zh": "参考与社区"
+      }
+    ],
     "comparison": {
       "headers": [
         "",
@@ -41,7 +73,7 @@ window.AAN_DATA = {
         ],
         [
           "Example",
-          "A \"Summarize\" button in a doc editor",
+          "A “Summarize” button in a doc editor",
           "Cursor, Perplexity, Claude Code"
         ]
       ],
@@ -68,7 +100,7 @@ window.AAN_DATA = {
         ],
         [
           "例子",
-          "文档里的\"总结\"按钮",
+          "文档里的“总结”按钮",
           "Cursor、Perplexity、Claude Code"
         ]
       ]
@@ -77,6 +109,7 @@ window.AAN_DATA = {
   "categories": [
     {
       "id": "foundations",
+      "group": "concepts",
       "emoji": "📖",
       "name": "Foundations & Concepts",
       "name_zh": "基础与概念",
@@ -98,11 +131,18 @@ window.AAN_DATA = {
           "note_zh": "奠基性论述:神经网络是一种新软件,用数据和权重取代手写逻辑。"
         },
         {
-          "title": "Software Is Changing (Again) — \"Software 3.0\"",
+          "title": "Software Is Changing (Again) — Software 3.0",
           "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
           "author": "Andrej Karpathy",
-          "note": "LLMs as a new programmable layer; \"the hottest new programming language is English.\"",
-          "note_zh": "把 LLM 看作新的可编程层;\"最热门的新编程语言是英语。\""
+          "note": "LLMs as a new programmable layer; the hottest new programming language is English.",
+          "note_zh": "把 LLM 看作新的可编程层;最热门的新编程语言是英语。"
+        },
+        {
+          "title": "[1hr Talk] Intro to Large Language Models",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "author": "Andrej Karpathy",
+          "note": "The single best one-hour explainer of what an LLM is and how it behaves.",
+          "note_zh": "关于 LLM 是什么、如何表现的最佳一小时讲解。"
         },
         {
           "title": "Emerging Architectures for LLM Applications",
@@ -129,6 +169,7 @@ window.AAN_DATA = {
     },
     {
       "id": "patterns",
+      "group": "concepts",
       "emoji": "🏗️",
       "name": "Architecture & Patterns",
       "name_zh": "架构与模式",
@@ -150,6 +191,13 @@ window.AAN_DATA = {
           "note_zh": "清晰的 Agent 模式分类法(提示链、路由、编排者-工人、评估者-优化者)及适用场景。"
         },
         {
+          "title": "LLM Powered Autonomous Agents",
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+          "author": "Lilian Weng",
+          "note": "The reference deep-dive on agent architecture: planning, memory, and tool use.",
+          "note_zh": "关于 Agent 架构的参考级深度文章:规划、记忆与工具使用。"
+        },
+        {
           "title": "Agentic Design Patterns",
           "url": "https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/",
           "author": "Andrew Ng / DeepLearning.AI",
@@ -167,6 +215,7 @@ window.AAN_DATA = {
     },
     {
       "id": "agents",
+      "group": "build",
       "emoji": "🤖",
       "name": "Agents",
       "name_zh": "智能体 Agents",
@@ -185,7 +234,7 @@ window.AAN_DATA = {
           "url": "https://arxiv.org/abs/2210.03629",
           "author": "Yao et al.",
           "note": "The reason-act-observe loop underlying most agents.",
-          "note_zh": "多数 Agent 背后的\"推理-行动-观察\"循环。"
+          "note_zh": "多数 Agent 背后的“推理-行动-观察”循环。"
         },
         {
           "title": "Reflexion",
@@ -212,15 +261,15 @@ window.AAN_DATA = {
           "title": "12-Factor Agents",
           "url": "https://github.com/humanlayer/12-factor-agents",
           "author": "HumanLayer",
-          "note": "Principles for building reliable, production-grade LLM agents — the '12-factor app' idea applied to agents.",
-          "note_zh": "构建可靠、可上生产的 LLM Agent 的原则——把\"12-factor app\"思想用到 Agent 上。"
+          "note": "Principles for production-grade LLM agents — the “12-factor app” idea applied to agents.",
+          "note_zh": "构建可上生产的 LLM Agent 的原则——把“12-factor app”思想用到 Agent 上。"
         },
         {
           "title": "Model Context Protocol (MCP)",
           "url": "https://modelcontextprotocol.io/",
           "author": "Anthropic",
-          "note": "Open standard for connecting models to tools and data sources — the \"USB-C of AI integrations.\"",
-          "note_zh": "连接模型与工具/数据的开放标准——AI 集成的\"USB-C\"。"
+          "note": "Open standard for connecting models to tools and data sources — the USB-C of AI integrations.",
+          "note_zh": "连接模型与工具/数据的开放标准——AI 集成的“USB-C”。"
         },
         {
           "title": "LangGraph",
@@ -237,18 +286,25 @@ window.AAN_DATA = {
           "note_zh": "用于多智能体工作流的轻量框架,支持交接与护栏。"
         },
         {
+          "title": "AutoGen",
+          "url": "https://microsoft.github.io/autogen/",
+          "author": "Microsoft",
+          "note": "Framework for multi-agent conversation and orchestration.",
+          "note_zh": "面向多智能体对话与编排的框架。"
+        },
+        {
           "title": "CrewAI",
           "url": "https://www.crewai.com/",
           "author": "CrewAI",
           "note": "Framework for orchestrating role-playing, collaborative agent crews.",
-          "note_zh": "编排\"角色扮演\"协作 Agent 团队的框架。"
+          "note_zh": "编排“角色扮演”协作 Agent 团队的框架。"
         },
         {
           "title": "smolagents",
           "url": "https://github.com/huggingface/smolagents",
           "author": "Hugging Face",
-          "note": "A minimal library for building agents that 'think in code' — tiny and readable.",
-          "note_zh": "构建\"用代码思考\"的 Agent 的极简库——小而易读。"
+          "note": "A minimal library for agents that think in code — tiny and readable.",
+          "note_zh": "构建“用代码思考”的 Agent 的极简库——小而易读。"
         },
         {
           "title": "Pydantic AI",
@@ -256,11 +312,26 @@ window.AAN_DATA = {
           "author": "Pydantic",
           "note": "Type-safe agent framework from the Pydantic team; strong structured outputs.",
           "note_zh": "Pydantic 团队出品的类型安全 Agent 框架,结构化输出能力强。"
+        },
+        {
+          "title": "OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands",
+          "author": "All Hands AI",
+          "note": "Open-source platform for AI software-engineering agents (formerly OpenDevin).",
+          "note_zh": "面向 AI 软件工程 Agent 的开源平台(前身 OpenDevin)。"
+        },
+        {
+          "title": "SWE-bench",
+          "url": "https://www.swebench.com/",
+          "author": "Princeton & Stanford",
+          "note": "The benchmark that measures whether coding agents can resolve real GitHub issues.",
+          "note_zh": "衡量编码 Agent 能否解决真实 GitHub issue 的基准。"
         }
       ]
     },
     {
       "id": "context",
+      "group": "build",
       "emoji": "🧩",
       "name": "Context Engineering, RAG & Memory",
       "name_zh": "上下文工程、RAG 与记忆",
@@ -289,6 +360,20 @@ window.AAN_DATA = {
           "note_zh": "RAG 全景综述,从朴素到进阶再到模块化。"
         },
         {
+          "title": "Introducing Contextual Retrieval",
+          "url": "https://www.anthropic.com/news/contextual-retrieval",
+          "author": "Anthropic",
+          "note": "A simple technique that dramatically cuts retrieval failures — practical and benchmarked.",
+          "note_zh": "一个能大幅降低检索失败率的简单技术——务实且有基准。"
+        },
+        {
+          "title": "MemGPT / Letta",
+          "url": "https://www.letta.com/",
+          "author": "Letta",
+          "note": "Treating the context window like an OS manages memory — agents with long-term recall.",
+          "note_zh": "把上下文窗口当作操作系统管理内存——具备长期记忆的 Agent。"
+        },
+        {
           "title": "LlamaIndex",
           "url": "https://www.llamaindex.ai/",
           "author": "LlamaIndex",
@@ -303,23 +388,130 @@ window.AAN_DATA = {
           "note_zh": "开源向量数据库,把检索能力嵌入应用。"
         },
         {
+          "title": "Weaviate",
+          "url": "https://weaviate.io/",
+          "author": "Weaviate",
+          "note": "Open-source vector database with hybrid search and built-in modules.",
+          "note_zh": "支持混合检索与内置模块的开源向量数据库。"
+        },
+        {
+          "title": "Qdrant",
+          "url": "https://qdrant.tech/",
+          "author": "Qdrant",
+          "note": "High-performance vector database written in Rust.",
+          "note_zh": "用 Rust 编写的高性能向量数据库。"
+        },
+        {
           "title": "Pinecone Learn",
           "url": "https://www.pinecone.io/learn/",
           "author": "Pinecone",
           "note": "High-quality tutorials on embeddings, vector search, and RAG.",
           "note_zh": "关于嵌入、向量检索与 RAG 的高质量教程。"
+        }
+      ]
+    },
+    {
+      "id": "prompting",
+      "group": "build",
+      "emoji": "✍️",
+      "name": "Prompting & Reasoning",
+      "name_zh": "提示与推理",
+      "description": "Techniques for getting more out of the model.",
+      "description_zh": "把模型潜力榨出来的技巧。",
+      "entries": [
+        {
+          "title": "Prompt Engineering Guide",
+          "url": "https://www.promptingguide.ai/",
+          "author": "DAIR.AI",
+          "note": "Comprehensive, well-organized reference for prompting techniques.",
+          "note_zh": "全面、条理清晰的提示技巧参考。"
         },
         {
-          "title": "Introducing Contextual Retrieval",
-          "url": "https://www.anthropic.com/news/contextual-retrieval",
+          "title": "Anthropic Prompt Engineering",
+          "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview",
           "author": "Anthropic",
-          "note": "A simple technique that dramatically cuts retrieval failures — practical and benchmarked.",
-          "note_zh": "一个能大幅降低检索失败率的简单技术——务实且有基准。"
+          "note": "Official, practical guidance for prompting Claude well.",
+          "note_zh": "官方的、务实的 Claude 提示指南。"
+        },
+        {
+          "title": "OpenAI Prompt Engineering Guide",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+          "author": "OpenAI",
+          "note": "Official tactics for prompting GPT models effectively.",
+          "note_zh": "高效提示 GPT 模型的官方策略。"
+        },
+        {
+          "title": "Prompt Engineering (post)",
+          "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+          "author": "Lilian Weng",
+          "note": "A rigorous survey-style walkthrough of prompting methods and why they work.",
+          "note_zh": "严谨的综述式梳理:各种提示方法及其奏效原因。"
+        },
+        {
+          "title": "Chain-of-Thought Prompting",
+          "url": "https://arxiv.org/abs/2201.11903",
+          "author": "Wei et al.",
+          "note": "Eliciting step-by-step reasoning dramatically improves complex tasks.",
+          "note_zh": "引导逐步推理可显著提升复杂任务表现。"
+        },
+        {
+          "title": "Self-Consistency",
+          "url": "https://arxiv.org/abs/2203.11171",
+          "author": "Wang et al.",
+          "note": "Sample multiple reasoning paths and take a majority vote.",
+          "note_zh": "采样多条推理路径再多数表决。"
+        },
+        {
+          "title": "Tree of Thoughts",
+          "url": "https://arxiv.org/abs/2305.10601",
+          "author": "Yao et al.",
+          "note": "Search over a tree of reasoning steps with lookahead and backtracking.",
+          "note_zh": "在推理步骤树上做带前瞻与回溯的搜索。"
+        },
+        {
+          "title": "The Prompt Report",
+          "url": "https://arxiv.org/abs/2406.06608",
+          "author": "Schulhoff et al.",
+          "note": "A systematic survey cataloguing 58+ prompting techniques.",
+          "note_zh": "系统性综述,梳理 58 余种提示技巧。"
+        }
+      ]
+    },
+    {
+      "id": "ux",
+      "group": "build",
+      "emoji": "🎨",
+      "name": "AI UX & Interface Patterns",
+      "name_zh": "AI 体验与界面模式",
+      "description": "Designing for probabilistic, generative, intent-driven products.",
+      "description_zh": "为概率性、生成式、意图驱动的产品做设计。",
+      "entries": [
+        {
+          "title": "Shape of AI",
+          "url": "https://www.shapeof.ai/",
+          "author": "Emily Campbell",
+          "note": "A pattern library of UX patterns for AI products — wayfinders, trust, governors, and more.",
+          "note_zh": "面向 AI 产品的 UX 模式库——引导、信任、约束等模式。"
+        },
+        {
+          "title": "NN/g: AI",
+          "url": "https://www.nngroup.com/topic/ai/",
+          "author": "Nielsen Norman Group",
+          "note": "Research-grounded UX guidance for generative AI and chat interfaces.",
+          "note_zh": "基于研究的生成式 AI 与对话界面 UX 指南。"
+        },
+        {
+          "title": "Generative UI (Vercel AI SDK)",
+          "url": "https://sdk.vercel.ai/docs/ai-sdk-rsc/generative-ui-state",
+          "author": "Vercel",
+          "note": "How to stream model-generated React components as the interface itself.",
+          "note_zh": "如何把模型生成的 React 组件作为界面本身进行流式渲染。"
         }
       ]
     },
     {
       "id": "eval",
+      "group": "quality",
       "emoji": "📊",
       "name": "Evaluation & Reliability",
       "name_zh": "评估与可靠性",
@@ -355,11 +547,11 @@ window.AAN_DATA = {
           "note_zh": "测试与红队评估 prompt 和 LLM 应用的开源工具。"
         },
         {
-          "title": "LMSYS Chatbot Arena",
-          "url": "https://lmarena.ai/",
-          "author": "LMSYS",
-          "note": "Crowdsourced, head-to-head model rankings via blind human preference votes.",
-          "note_zh": "通过盲测人类偏好投票得到的众包模型对战排行。"
+          "title": "DeepEval",
+          "url": "https://github.com/confident-ai/deepeval",
+          "author": "Confident AI",
+          "note": "A pytest-like framework for unit-testing LLM outputs.",
+          "note_zh": "类 pytest 的框架,用来对 LLM 输出做单元测试。"
         },
         {
           "title": "Inspect",
@@ -367,56 +559,111 @@ window.AAN_DATA = {
           "author": "UK AI Safety Institute",
           "note": "A serious, open-source framework for evaluating LLMs, built for rigor.",
           "note_zh": "严谨、开源的 LLM 评估框架,为可靠性而生。"
+        },
+        {
+          "title": "HELM",
+          "url": "https://crfm.stanford.edu/helm/",
+          "author": "Stanford CRFM",
+          "note": "A holistic, transparent benchmark across many models and scenarios.",
+          "note_zh": "覆盖众多模型与场景的整体、透明基准。"
+        },
+        {
+          "title": "LMSYS Chatbot Arena",
+          "url": "https://lmarena.ai/",
+          "author": "LMSYS",
+          "note": "Crowdsourced, head-to-head model rankings via blind human preference votes.",
+          "note_zh": "通过盲测人类偏好投票得到的众包模型对战排行。"
         }
       ]
     },
     {
-      "id": "prompting",
-      "emoji": "✍️",
-      "name": "Prompting & Reasoning",
-      "name_zh": "提示与推理",
-      "description": "Techniques for getting more out of the model.",
-      "description_zh": "把模型潜力榨出来的技巧。",
+      "id": "ops",
+      "group": "quality",
+      "emoji": "🔭",
+      "name": "Observability & LLMOps",
+      "name_zh": "可观测性与 LLMOps",
+      "description": "Tracing, monitoring, and operating LLM systems in production.",
+      "description_zh": "在生产中追踪、监控并运维 LLM 系统。",
       "entries": [
         {
-          "title": "Prompt Engineering Guide",
-          "url": "https://www.promptingguide.ai/",
-          "author": "DAIR.AI",
-          "note": "Comprehensive, well-organized reference for prompting techniques.",
-          "note_zh": "全面、条理清晰的提示技巧参考。"
+          "title": "LangSmith",
+          "url": "https://www.langchain.com/langsmith",
+          "author": "LangChain",
+          "note": "Tracing, evaluation, and monitoring for LLM apps — framework-agnostic.",
+          "note_zh": "面向 LLM 应用的追踪、评估与监控,框架无关。"
         },
         {
-          "title": "Anthropic Prompt Engineering",
-          "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview",
+          "title": "Langfuse",
+          "url": "https://langfuse.com/",
+          "author": "Langfuse",
+          "note": "Open-source LLM engineering platform: tracing, evals, prompt management.",
+          "note_zh": "开源 LLM 工程平台:追踪、评估、提示管理。"
+        },
+        {
+          "title": "Arize Phoenix",
+          "url": "https://github.com/Arize-ai/phoenix",
+          "author": "Arize AI",
+          "note": "Open-source observability for LLM/agent apps with OpenTelemetry tracing.",
+          "note_zh": "面向 LLM/Agent 应用的开源可观测性,支持 OpenTelemetry 追踪。"
+        },
+        {
+          "title": "Helicone",
+          "url": "https://www.helicone.ai/",
+          "author": "Helicone",
+          "note": "Drop-in observability and cost monitoring via a proxy.",
+          "note_zh": "通过代理即插即用的可观测性与成本监控。"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "group": "quality",
+      "emoji": "🛡️",
+      "name": "Safety, Security & Governance",
+      "name_zh": "安全与治理",
+      "description": "Building responsibly: threats, alignment, and policy.",
+      "description_zh": "负责任地构建:威胁、对齐与政策。",
+      "entries": [
+        {
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+          "author": "OWASP",
+          "note": "The canonical security checklist for LLM apps — prompt injection, data leakage, and more.",
+          "note_zh": "LLM 应用的权威安全清单——提示注入、数据泄露等。"
+        },
+        {
+          "title": "Prompt Injection (series)",
+          "url": "https://simonwillison.net/series/prompt-injection/",
+          "author": "Simon Willison",
+          "note": "The definitive running coverage of prompt injection — the field's hardest unsolved security problem.",
+          "note_zh": "关于提示注入最权威的持续报道——该领域最棘手的未解安全难题。"
+        },
+        {
+          "title": "NIST AI Risk Management Framework",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "author": "NIST",
+          "note": "A widely-referenced framework for managing AI risk across the lifecycle.",
+          "note_zh": "被广泛引用的全生命周期 AI 风险管理框架。"
+        },
+        {
+          "title": "AI Incident Database",
+          "url": "https://incidentdatabase.ai/",
+          "author": "Responsible AI Collaborative",
+          "note": "A searchable record of real-world AI harms — learn from what has gone wrong.",
+          "note_zh": "可检索的真实 AI 事故记录——从已发生的失败中学习。"
+        },
+        {
+          "title": "Core Views on AI Safety",
+          "url": "https://www.anthropic.com/news/core-views-on-ai-safety",
           "author": "Anthropic",
-          "note": "Official, practical guidance for prompting Claude well.",
-          "note_zh": "官方的、务实的 Claude 提示指南。"
-        },
-        {
-          "title": "Chain-of-Thought Prompting",
-          "url": "https://arxiv.org/abs/2201.11903",
-          "author": "Wei et al.",
-          "note": "Eliciting step-by-step reasoning dramatically improves complex tasks.",
-          "note_zh": "引导逐步推理可显著提升复杂任务表现。"
-        },
-        {
-          "title": "Self-Consistency",
-          "url": "https://arxiv.org/abs/2203.11171",
-          "author": "Wang et al.",
-          "note": "Sample multiple reasoning paths and take a majority vote.",
-          "note_zh": "采样多条推理路径再多数表决。"
-        },
-        {
-          "title": "Tree of Thoughts",
-          "url": "https://arxiv.org/abs/2305.10601",
-          "author": "Yao et al.",
-          "note": "Search over a tree of reasoning steps with lookahead and backtracking.",
-          "note_zh": "在推理步骤树上做带前瞻与回溯的搜索。"
+          "note": "A clear articulation of why and how to take frontier-model safety seriously.",
+          "note_zh": "清晰阐述为何以及如何认真对待前沿模型安全。"
         }
       ]
     },
     {
       "id": "tools",
+      "group": "stack",
       "emoji": "🛠️",
       "name": "Tools, Frameworks & SDKs",
       "name_zh": "工具、框架与 SDK",
@@ -445,6 +692,13 @@ window.AAN_DATA = {
           "note_zh": "构建流式 AI 界面与 Agent 的 TypeScript 工具包。"
         },
         {
+          "title": "Semantic Kernel",
+          "url": "https://github.com/microsoft/semantic-kernel",
+          "author": "Microsoft",
+          "note": "SDK for integrating LLMs into apps across C#, Python, and Java.",
+          "note_zh": "把 LLM 集成进应用的 SDK,支持 C#、Python、Java。"
+        },
+        {
           "title": "DSPy",
           "url": "https://github.com/stanfordnlp/dspy",
           "author": "Stanford NLP",
@@ -457,6 +711,13 @@ window.AAN_DATA = {
           "author": "Jason Liu",
           "note": "Structured outputs from LLMs via Pydantic — reliable JSON, every time.",
           "note_zh": "用 Pydantic 从 LLM 拿结构化输出——稳定的 JSON。"
+        },
+        {
+          "title": "Outlines",
+          "url": "https://github.com/dottxt-ai/outlines",
+          "author": "dottxt",
+          "note": "Guaranteed-structured generation via constrained decoding.",
+          "note_zh": "通过受限解码实现保证结构化的生成。"
         },
         {
           "title": "LiteLLM",
@@ -483,6 +744,7 @@ window.AAN_DATA = {
     },
     {
       "id": "models",
+      "group": "stack",
       "emoji": "🧠",
       "name": "Models & APIs",
       "name_zh": "模型与 API",
@@ -511,6 +773,20 @@ window.AAN_DATA = {
           "note_zh": "Gemini 多模态模型族文档。"
         },
         {
+          "title": "DeepSeek",
+          "url": "https://www.deepseek.com/",
+          "author": "DeepSeek",
+          "note": "Open, strong, and cheap reasoning models that reshaped cost expectations.",
+          "note_zh": "开放、强大且低价的推理模型,重塑了成本预期。"
+        },
+        {
+          "title": "Cohere",
+          "url": "https://cohere.com/",
+          "author": "Cohere",
+          "note": "Enterprise-focused models with strong embeddings and reranking.",
+          "note_zh": "面向企业的模型,嵌入与重排能力强。"
+        },
+        {
           "title": "Hugging Face",
           "url": "https://huggingface.co/",
           "author": "Hugging Face",
@@ -525,6 +801,13 @@ window.AAN_DATA = {
           "note_zh": "横跨众多厂商的统一 API 与市场。"
         },
         {
+          "title": "Replicate",
+          "url": "https://replicate.com/",
+          "author": "Replicate",
+          "note": "Run and fine-tune open models via a simple API.",
+          "note_zh": "通过简单 API 运行并微调开源模型。"
+        },
+        {
           "title": "Groq",
           "url": "https://groq.com/",
           "author": "Groq",
@@ -534,19 +817,172 @@ window.AAN_DATA = {
       ]
     },
     {
+      "id": "open-models",
+      "group": "stack",
+      "emoji": "🧬",
+      "name": "Open Models & Fine-tuning",
+      "name_zh": "开源模型与微调",
+      "description": "Owning your weights: open models and adapting them.",
+      "description_zh": "掌握自己的权重:开源模型与微调。",
+      "entries": [
+        {
+          "title": "Llama",
+          "url": "https://www.llama.com/",
+          "author": "Meta",
+          "note": "The open-weight model family that catalyzed the local/open ecosystem.",
+          "note_zh": "催化本地/开源生态的开源权重模型族。"
+        },
+        {
+          "title": "Mistral AI",
+          "url": "https://mistral.ai/",
+          "author": "Mistral",
+          "note": "Efficient open-weight European models with strong performance-per-parameter.",
+          "note_zh": "高效的欧洲开源权重模型,单位参数性能强。"
+        },
+        {
+          "title": "Unsloth",
+          "url": "https://unsloth.ai/",
+          "author": "Unsloth",
+          "note": "Fine-tune open LLMs 2x faster with far less memory.",
+          "note_zh": "以 2 倍速度、远更低显存微调开源 LLM。"
+        },
+        {
+          "title": "TRL",
+          "url": "https://github.com/huggingface/trl",
+          "author": "Hugging Face",
+          "note": "Train and align transformers with SFT, DPO, and RLHF.",
+          "note_zh": "用 SFT、DPO、RLHF 训练并对齐 transformer。"
+        },
+        {
+          "title": "vLLM",
+          "url": "https://github.com/vllm-project/vllm",
+          "author": "vLLM",
+          "note": "High-throughput, memory-efficient inference and serving engine.",
+          "note_zh": "高吞吐、省显存的推理与服务引擎。"
+        },
+        {
+          "title": "QLoRA",
+          "url": "https://arxiv.org/abs/2305.14314",
+          "author": "Dettmers et al.",
+          "note": "Fine-tune large models on a single GPU via 4-bit quantization — a democratizing result.",
+          "note_zh": "通过 4-bit 量化在单张 GPU 上微调大模型——具普惠意义的成果。"
+        }
+      ]
+    },
+    {
+      "id": "multimodal",
+      "group": "stack",
+      "emoji": "🎬",
+      "name": "Multimodal & Creative AI",
+      "name_zh": "多模态与创意 AI",
+      "description": "Beyond text: image, audio, music, and video generation.",
+      "description_zh": "超越文本:图像、音频、音乐与视频生成。",
+      "entries": [
+        {
+          "title": "Midjourney",
+          "url": "https://www.midjourney.com/",
+          "author": "Midjourney",
+          "note": "Best-in-class text-to-image generation with a distinctive aesthetic.",
+          "note_zh": "一流的文生图,风格独特。"
+        },
+        {
+          "title": "ElevenLabs",
+          "url": "https://elevenlabs.io/",
+          "author": "ElevenLabs",
+          "note": "State-of-the-art voice synthesis and cloning.",
+          "note_zh": "顶尖的语音合成与声音克隆。"
+        },
+        {
+          "title": "Suno",
+          "url": "https://suno.com/",
+          "author": "Suno",
+          "note": "Generate full songs — vocals and instruments — from a prompt.",
+          "note_zh": "从一句话生成完整歌曲——人声与乐器俱全。"
+        },
+        {
+          "title": "Runway",
+          "url": "https://runwayml.com/",
+          "author": "Runway",
+          "note": "Generative video tools used in real film and creative production.",
+          "note_zh": "用于真实影视与创意制作的生成式视频工具。"
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "group": "practice",
+      "emoji": "🎓",
+      "name": "AI Native Development",
+      "name_zh": "AI Native 开发实践",
+      "description": "Building software the AI Native way — prompts, evals, and context as first-class engineering artifacts.",
+      "description_zh": "用 AI Native 的方式做软件——把 prompt、eval、上下文当作一等工程产物。",
+      "entries": [
+        {
+          "title": "Claude Code Best Practices",
+          "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+          "author": "Anthropic",
+          "note": "How to actually work effectively with an agentic coding tool.",
+          "note_zh": "如何高效使用 Agent 编码工具的实战经验。"
+        },
+        {
+          "title": "Simon Willison's Weblog",
+          "url": "https://simonwillison.net/",
+          "author": "Simon Willison",
+          "note": "The best running commentary on practical LLM application development.",
+          "note_zh": "关于 LLM 应用实战开发的最佳持续评论。"
+        },
+        {
+          "title": "The Rise of the AI Engineer",
+          "url": "https://www.latent.space/p/ai-engineer",
+          "author": "swyx / Latent Space",
+          "note": "The essay that named the AI Engineer role and its emerging discipline.",
+          "note_zh": "为“AI 工程师”这一角色命名并定义其新兴学科的文章。"
+        },
+        {
+          "title": "What We Learned Building with LLMs (Part 1)",
+          "url": "https://applied-llms.org/",
+          "author": "Yan, Bornstein, Husain et al.",
+          "note": "Hard-won tactical, operational, and strategic lessons from shipping LLM products.",
+          "note_zh": "把 LLM 产品做出来过程中得来的战术、运营与战略经验。"
+        },
+        {
+          "title": "Aider",
+          "url": "https://aider.chat/",
+          "author": "Paul Gauthier",
+          "note": "AI pair programming in your terminal, with deep git integration.",
+          "note_zh": "终端里的 AI 结对编程,深度集成 git。"
+        },
+        {
+          "title": "Continue",
+          "url": "https://www.continue.dev/",
+          "author": "Continue",
+          "note": "Open-source AI code assistant you can fully customize.",
+          "note_zh": "可完全自定义的开源 AI 编码助手。"
+        },
+        {
+          "title": "Cline",
+          "url": "https://cline.bot/",
+          "author": "Cline",
+          "note": "An autonomous coding agent inside VS Code.",
+          "note_zh": "VS Code 内的自主编码 Agent。"
+        }
+      ]
+    },
+    {
       "id": "products",
+      "group": "practice",
       "emoji": "🚀",
       "name": "AI Native Products",
       "name_zh": "AI Native 产品",
       "description": "Real products examined for what makes them native. Teardowns especially welcome.",
-      "description_zh": "真实产品,看它们\"原生\"在哪。尤其欢迎拆解。",
+      "description_zh": "真实产品,看它们“原生”在哪。尤其欢迎拆解。",
       "entries": [
         {
           "title": "Perplexity",
           "url": "https://www.perplexity.ai/",
           "author": "Perplexity",
-          "note": "Answer engine; the product *is* retrieval + generation.",
-          "note_zh": "答案引擎;产品本身*就是*检索 + 生成。"
+          "note": "Answer engine; the product is retrieval + generation.",
+          "note_zh": "答案引擎;产品本身就是检索 + 生成。"
         },
         {
           "title": "Cursor",
@@ -568,6 +1004,20 @@ window.AAN_DATA = {
           "author": "Vercel",
           "note": "Generative UI from natural language.",
           "note_zh": "从自然语言生成 UI。"
+        },
+        {
+          "title": "bolt.new",
+          "url": "https://bolt.new/",
+          "author": "StackBlitz",
+          "note": "Prompt-to-full-stack-app, running entirely in the browser.",
+          "note_zh": "从一句话到全栈应用,完全在浏览器里运行。"
+        },
+        {
+          "title": "Lovable",
+          "url": "https://lovable.dev/",
+          "author": "Lovable",
+          "note": "Build and ship apps by describing them in plain language.",
+          "note_zh": "用自然语言描述就能构建并上线应用。"
         },
         {
           "title": "GitHub Copilot",
@@ -614,52 +1064,8 @@ window.AAN_DATA = {
       ]
     },
     {
-      "id": "dev",
-      "emoji": "🎓",
-      "name": "AI Native Development",
-      "name_zh": "AI Native 开发实践",
-      "description": "Building software the AI Native way — prompts, evals, and context as first-class engineering artifacts.",
-      "description_zh": "用 AI Native 的方式做软件——把 prompt、eval、上下文当作一等工程产物。",
-      "entries": [
-        {
-          "title": "Claude Code Best Practices",
-          "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
-          "author": "Anthropic",
-          "note": "How to actually work effectively with an agentic coding tool.",
-          "note_zh": "如何高效使用 Agent 编码工具的实战经验。"
-        },
-        {
-          "title": "Simon Willison's Weblog",
-          "url": "https://simonwillison.net/",
-          "author": "Simon Willison",
-          "note": "The best running commentary on practical LLM application development.",
-          "note_zh": "关于 LLM 应用实战开发的最佳持续评论。"
-        },
-        {
-          "title": "The Rise of the AI Engineer",
-          "url": "https://www.latent.space/p/ai-engineer",
-          "author": "swyx / Latent Space",
-          "note": "The essay that named the AI Engineer role and its emerging discipline.",
-          "note_zh": "为\"AI 工程师\"这一角色命名并定义其新兴学科的文章。"
-        },
-        {
-          "title": "What We Learned Building with LLMs (Part 1)",
-          "url": "https://applied-llms.org/",
-          "author": "Yan, Bornstein, Husain et al.",
-          "note": "Hard-won tactical, operational, and strategic lessons from shipping LLM products.",
-          "note_zh": "把 LLM 产品做出来过程中得来的战术、运营与战略经验。"
-        },
-        {
-          "title": "Aider",
-          "url": "https://aider.chat/",
-          "author": "Paul Gauthier",
-          "note": "AI pair programming in your terminal, with deep git integration.",
-          "note_zh": "终端里的 AI 结对编程,深度集成 git。"
-        }
-      ]
-    },
-    {
       "id": "papers",
+      "group": "reference",
       "emoji": "📚",
       "name": "Papers & Deep Reads",
       "name_zh": "论文与深读",
@@ -672,6 +1078,13 @@ window.AAN_DATA = {
           "author": "Vaswani et al.",
           "note": "The Transformer — the architecture all of this is built on.",
           "note_zh": "Transformer——这一切的底层架构。"
+        },
+        {
+          "title": "Scaling Laws for Neural Language Models",
+          "url": "https://arxiv.org/abs/2001.08361",
+          "author": "Kaplan et al.",
+          "note": "The empirical laws that justified scaling models up.",
+          "note_zh": "为“把模型做大”提供依据的经验规律。"
         },
         {
           "title": "Language Models are Few-Shot Learners (GPT-3)",
@@ -688,6 +1101,20 @@ window.AAN_DATA = {
           "note_zh": "RLHF——原始模型如何变成有用的助手。"
         },
         {
+          "title": "Training Compute-Optimal LLMs (Chinchilla)",
+          "url": "https://arxiv.org/abs/2203.15556",
+          "author": "Hoffmann et al.",
+          "note": "Reframed how to trade off model size against training data.",
+          "note_zh": "重新界定了模型大小与训练数据之间的取舍。"
+        },
+        {
+          "title": "LoRA",
+          "url": "https://arxiv.org/abs/2106.09685",
+          "author": "Hu et al.",
+          "note": "Low-rank adaptation made fine-tuning cheap and modular.",
+          "note_zh": "低秩适配让微调变得廉价且模块化。"
+        },
+        {
           "title": "Constitutional AI",
           "url": "https://arxiv.org/abs/2212.08073",
           "author": "Bai et al.",
@@ -700,194 +1127,26 @@ window.AAN_DATA = {
           "author": "Rafailov et al.",
           "note": "A simpler, RL-free path to preference alignment.",
           "note_zh": "更简单、无需 RL 的偏好对齐方法。"
-        }
-      ]
-    },
-    {
-      "id": "media",
-      "emoji": "🎙️",
-      "name": "Talks, Podcasts & Newsletters",
-      "name_zh": "演讲、播客与简报",
-      "description": "Stay current.",
-      "description_zh": "保持更新。",
-      "entries": [
-        {
-          "title": "Latent Space",
-          "url": "https://www.latent.space/",
-          "author": "swyx & Alessio",
-          "note": "The podcast and newsletter of record for AI engineers.",
-          "note_zh": "AI 工程师的标杆播客与简报。"
         },
         {
-          "title": "Dwarkesh Podcast",
-          "url": "https://www.dwarkesh.com/",
-          "author": "Dwarkesh Patel",
-          "note": "Long-form, unusually deep interviews with AI researchers and thinkers.",
-          "note_zh": "与 AI 研究者和思想者的长篇深度访谈。"
+          "title": "Sparks of Artificial General Intelligence",
+          "url": "https://arxiv.org/abs/2303.12712",
+          "author": "Bubeck et al.",
+          "note": "An early, provocative analysis of GPT-4's surprising capabilities.",
+          "note_zh": "对 GPT-4 惊人能力的早期、引发争议的分析。"
         },
         {
-          "title": "AI Engineer",
-          "url": "https://www.ai.engineer/",
-          "author": "AI Engineer",
-          "note": "The conference and community for the emerging AI Engineer discipline; talks are on YouTube.",
-          "note_zh": "面向新兴\"AI 工程师\"学科的大会与社区,演讲在 YouTube 上。"
-        },
-        {
-          "title": "The Batch",
-          "url": "https://www.deeplearning.ai/the-batch/",
-          "author": "Andrew Ng / DeepLearning.AI",
-          "note": "Weekly, accessible roundup of what matters in AI.",
-          "note_zh": "每周一期、通俗易懂的 AI 要闻梳理。"
-        },
-        {
-          "title": "Last Week in AI",
-          "url": "https://lastweekin.ai/",
-          "author": "Last Week in AI",
-          "note": "A reliable weekly digest of the most important AI news and research.",
-          "note_zh": "可靠的每周一期 AI 要闻与研究摘要。"
-        }
-      ]
-    },
-    {
-      "id": "ux",
-      "emoji": "🎨",
-      "name": "AI UX & Interface Patterns",
-      "name_zh": "AI 体验与界面模式",
-      "description": "Designing for probabilistic, generative, intent-driven products.",
-      "description_zh": "为概率性、生成式、意图驱动的产品做设计。",
-      "entries": [
-        {
-          "title": "Shape of AI",
-          "url": "https://www.shapeof.ai/",
-          "author": "Emily Campbell",
-          "note": "A pattern library of UX patterns for AI products — wayfinders, trust, governors, and more.",
-          "note_zh": "面向 AI 产品的 UX 模式库——引导、信任、约束等模式。"
-        },
-        {
-          "title": "NN/g: AI",
-          "url": "https://www.nngroup.com/topic/ai/",
-          "author": "Nielsen Norman Group",
-          "note": "Research-grounded UX guidance for generative AI and chat interfaces.",
-          "note_zh": "基于研究的生成式 AI 与对话界面 UX 指南。"
-        },
-        {
-          "title": "Generative UI (Vercel AI SDK)",
-          "url": "https://sdk.vercel.ai/docs/ai-sdk-rsc/generative-ui-state",
-          "author": "Vercel",
-          "note": "How to stream model-generated React components as the interface itself.",
-          "note_zh": "如何把模型生成的 React 组件作为界面本身进行流式渲染。"
-        }
-      ]
-    },
-    {
-      "id": "safety",
-      "emoji": "🛡️",
-      "name": "Safety, Security & Governance",
-      "name_zh": "安全与治理",
-      "description": "Building responsibly: threats, alignment, and policy.",
-      "description_zh": "负责任地构建:威胁、对齐与政策。",
-      "entries": [
-        {
-          "title": "OWASP Top 10 for LLM Applications",
-          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
-          "author": "OWASP",
-          "note": "The canonical security checklist for LLM apps — prompt injection, data leakage, and more.",
-          "note_zh": "LLM 应用的权威安全清单——提示注入、数据泄露等。"
-        },
-        {
-          "title": "Prompt Injection (series)",
-          "url": "https://simonwillison.net/series/prompt-injection/",
-          "author": "Simon Willison",
-          "note": "The definitive running coverage of prompt injection — the field's hardest unsolved security problem.",
-          "note_zh": "关于提示注入最权威的持续报道——该领域最棘手的未解安全难题。"
-        },
-        {
-          "title": "NIST AI Risk Management Framework",
-          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
-          "author": "NIST",
-          "note": "A widely-referenced framework for managing AI risk across the lifecycle.",
-          "note_zh": "被广泛引用的全生命周期 AI 风险管理框架。"
-        },
-        {
-          "title": "Core Views on AI Safety",
-          "url": "https://www.anthropic.com/news/core-views-on-ai-safety",
-          "author": "Anthropic",
-          "note": "A clear articulation of why and how to take frontier-model safety seriously.",
-          "note_zh": "清晰阐述为何以及如何认真对待前沿模型安全。"
-        }
-      ]
-    },
-    {
-      "id": "ops",
-      "emoji": "🔭",
-      "name": "Observability & LLMOps",
-      "name_zh": "可观测性与 LLMOps",
-      "description": "Tracing, monitoring, and operating LLM systems in production.",
-      "description_zh": "在生产中追踪、监控并运维 LLM 系统。",
-      "entries": [
-        {
-          "title": "LangSmith",
-          "url": "https://www.langchain.com/langsmith",
-          "author": "LangChain",
-          "note": "Tracing, evaluation, and monitoring for LLM apps — framework-agnostic.",
-          "note_zh": "面向 LLM 应用的追踪、评估与监控,框架无关。"
-        },
-        {
-          "title": "Langfuse",
-          "url": "https://langfuse.com/",
-          "author": "Langfuse",
-          "note": "Open-source LLM engineering platform: tracing, evals, prompt management.",
-          "note_zh": "开源 LLM 工程平台:追踪、评估、提示管理。"
-        },
-        {
-          "title": "Helicone",
-          "url": "https://www.helicone.ai/",
-          "author": "Helicone",
-          "note": "Drop-in observability and cost monitoring via a proxy.",
-          "note_zh": "通过代理即插即用的可观测性与成本监控。"
-        }
-      ]
-    },
-    {
-      "id": "open-models",
-      "emoji": "🧬",
-      "name": "Open Models & Fine-tuning",
-      "name_zh": "开源模型与微调",
-      "description": "Owning your weights: open models and adapting them.",
-      "description_zh": "掌握自己的权重:开源模型与微调。",
-      "entries": [
-        {
-          "title": "Llama",
-          "url": "https://www.llama.com/",
+          "title": "The Llama 3 Herd of Models",
+          "url": "https://arxiv.org/abs/2407.21783",
           "author": "Meta",
-          "note": "The open-weight model family that catalyzed the local/open ecosystem.",
-          "note_zh": "催化本地/开源生态的开源权重模型族。"
-        },
-        {
-          "title": "Mistral AI",
-          "url": "https://mistral.ai/",
-          "author": "Mistral",
-          "note": "Efficient open-weight European models with strong performance-per-parameter.",
-          "note_zh": "高效的欧洲开源权重模型,单位参数性能强。"
-        },
-        {
-          "title": "Unsloth",
-          "url": "https://unsloth.ai/",
-          "author": "Unsloth",
-          "note": "Fine-tune open LLMs 2x faster with far less memory.",
-          "note_zh": "以 2 倍速度、远更低显存微调开源 LLM。"
-        },
-        {
-          "title": "QLoRA",
-          "url": "https://arxiv.org/abs/2305.14314",
-          "author": "Dettmers et al.",
-          "note": "Fine-tune large models on a single GPU via 4-bit quantization — a democratizing result.",
-          "note_zh": "通过 4-bit 量化在单张 GPU 上微调大模型——具普惠意义的成果。"
+          "note": "A detailed, open account of training a frontier-class open model.",
+          "note_zh": "训练前沿级开源模型的详尽、开放报告。"
         }
       ]
     },
     {
       "id": "learning",
+      "group": "reference",
       "emoji": "🧑‍🏫",
       "name": "Courses & Learning",
       "name_zh": "课程与学习",
@@ -909,6 +1168,13 @@ window.AAN_DATA = {
           "note_zh": "免费的端到端课程,讲如何构建并部署 AI Agent。"
         },
         {
+          "title": "Generative AI for Beginners",
+          "url": "https://github.com/microsoft/generative-ai-for-beginners",
+          "author": "Microsoft",
+          "note": "A free, popular 21-lesson course covering the fundamentals.",
+          "note_zh": "免费、热门的 21 课课程,覆盖基础知识。"
+        },
+        {
           "title": "Anthropic Courses",
           "url": "https://github.com/anthropics/courses",
           "author": "Anthropic",
@@ -916,11 +1182,85 @@ window.AAN_DATA = {
           "note_zh": "官方 notebook,讲提示、工具使用与用 Claude 构建。"
         },
         {
+          "title": "LLM Bootcamp",
+          "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+          "author": "Full Stack Deep Learning",
+          "note": "A free, production-minded crash course on building LLM apps.",
+          "note_zh": "免费、面向生产的 LLM 应用速成课。"
+        },
+        {
           "title": "Neural Networks: Zero to Hero",
           "url": "https://karpathy.ai/zero-to-hero.html",
           "author": "Andrej Karpathy",
           "note": "Build an LLM from scratch, line by line — the best ground-up course.",
           "note_zh": "从零、逐行构建一个 LLM——最好的打地基课程。"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "group": "reference",
+      "emoji": "🎙️",
+      "name": "Talks, Podcasts & Newsletters",
+      "name_zh": "演讲、播客与简报",
+      "description": "Stay current.",
+      "description_zh": "保持更新。",
+      "entries": [
+        {
+          "title": "Latent Space",
+          "url": "https://www.latent.space/",
+          "author": "swyx & Alessio",
+          "note": "The podcast and newsletter of record for AI engineers.",
+          "note_zh": "AI 工程师的标杆播客与简报。"
+        },
+        {
+          "title": "One Useful Thing",
+          "url": "https://www.oneusefulthing.org/",
+          "author": "Ethan Mollick",
+          "note": "Grounded, accessible writing on actually using AI in work and life.",
+          "note_zh": "踏实、易懂地讲如何在工作与生活中真正用 AI。"
+        },
+        {
+          "title": "Interconnects",
+          "url": "https://www.interconnects.ai/",
+          "author": "Nathan Lambert",
+          "note": "Sharp analysis of model training, RLHF, and the open-model frontier.",
+          "note_zh": "对模型训练、RLHF 与开源模型前沿的犀利分析。"
+        },
+        {
+          "title": "Dwarkesh Podcast",
+          "url": "https://www.dwarkesh.com/",
+          "author": "Dwarkesh Patel",
+          "note": "Long-form, unusually deep interviews with AI researchers and thinkers.",
+          "note_zh": "与 AI 研究者和思想者的长篇深度访谈。"
+        },
+        {
+          "title": "AI Snake Oil",
+          "url": "https://www.aisnakeoil.com/",
+          "author": "Narayanan & Kapoor",
+          "note": "A needed counterweight: separating real AI capability from hype.",
+          "note_zh": "必要的对冲:把真实的 AI 能力与炒作区分开。"
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://www.ai.engineer/",
+          "author": "AI Engineer",
+          "note": "The conference and community for the emerging AI Engineer discipline; talks are on YouTube.",
+          "note_zh": "面向新兴“AI 工程师”学科的大会与社区,演讲在 YouTube 上。"
+        },
+        {
+          "title": "The Batch",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "author": "Andrew Ng / DeepLearning.AI",
+          "note": "Weekly, accessible roundup of what matters in AI.",
+          "note_zh": "每周一期、通俗易懂的 AI 要闻梳理。"
+        },
+        {
+          "title": "Last Week in AI",
+          "url": "https://lastweekin.ai/",
+          "author": "Last Week in AI",
+          "note": "A reliable weekly digest of the most important AI news and research.",
+          "note_zh": "可靠的每周一期 AI 要闻与研究摘要。"
         }
       ]
     }

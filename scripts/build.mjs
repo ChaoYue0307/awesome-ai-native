@@ -30,16 +30,24 @@ function comparisonTable(meta, zh) {
   return [head, sep, body].join("\n");
 }
 
-function toc(categories, zh) {
-  return categories
-    .map((cat) => {
-      const name = zh ? cat.name_zh : cat.name;
-      const anchor = `${cat.emoji} ${name}`
-        .toLowerCase()
-        .replace(/[^\w\s一-鿿-]/g, "")
-        .trim()
-        .replace(/\s+/g, "-");
-      return `- [${cat.emoji} ${name}](#${anchor})`;
+const anchorFor = (text) =>
+  text.toLowerCase().replace(/[^\w\s一-鿿-]/g, "").trim().replace(/\s+/g, "-");
+
+const groupName = (g, zh) => (zh && g.name_zh ? g.name_zh : g.name);
+
+// Categories belonging to a group, in array order.
+const catsInGroup = (gid) => data.categories.filter((c) => c.group === gid);
+
+function toc(zh) {
+  return data.meta.groups
+    .map((g) => {
+      const items = catsInGroup(g.id)
+        .map((cat) => {
+          const name = zh ? cat.name_zh : cat.name;
+          return `  - [${cat.emoji} ${name}](#${anchorFor(`${cat.emoji} ${name}`)})`;
+        })
+        .join("\n");
+      return `- **${groupName(g, zh)}**\n${items}`;
     })
     .join("\n");
 }
@@ -54,7 +62,16 @@ function categorySection(cat, zh) {
   const name = zh ? cat.name_zh : cat.name;
   const desc = zh && cat.description_zh ? cat.description_zh : cat.description;
   const entries = cat.entries.map((e) => entryLine(e, zh)).join("\n");
-  return `## ${cat.emoji} ${name}\n\n${desc}\n\n${entries}\n`;
+  return `### ${cat.emoji} ${name}\n\n${desc}\n\n${entries}\n`;
+}
+
+function renderSections(zh) {
+  return data.meta.groups
+    .map((g) => {
+      const body = catsInGroup(g.id).map((c) => categorySection(c, zh)).join("\n");
+      return `## ${groupName(g, zh)}\n\n${body}`;
+    })
+    .join("\n");
 }
 
 function buildReadme(zh) {
@@ -64,7 +81,7 @@ function buildReadme(zh) {
   const concepts = zh
     ? "完整概念拆解见 **[docs/concepts.md](docs/concepts.md)**(英文)。"
     : "For the full conceptual breakdown, see **[docs/concepts.md](docs/concepts.md)**.";
-  const whatHeading = zh ? '什么是 "AI Native"?' : 'What is "AI Native"?';
+  const whatHeading = zh ? "什么是 AI Native?" : "What is AI Native?";
   const contentsHeading = zh ? "目录" : "Contents";
   const analogy = zh
     ? "> 就像 Uber 和 Instagram 是*移动原生*(离开手机就不存在)而非*移动增强*,AI Native 产品离开模型就无法成立。"
@@ -77,7 +94,7 @@ function buildReadme(zh) {
     ? "**🌐 在线网页:** 打开 [`index.html`](index.html) 或部署到 GitHub Pages。"
     : "**🌐 Website:** open [`index.html`](index.html) locally or deploy it to GitHub Pages.";
 
-  const sections = data.categories.map((c) => categorySection(c, zh)).join("\n");
+  const sections = renderSections(zh);
 
   return `# ${m.title} [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
@@ -103,7 +120,7 @@ ${concepts}
 
 ## ${contentsHeading}
 
-${toc(data.categories, zh)}
+${toc(zh)}
 
 ---
 
