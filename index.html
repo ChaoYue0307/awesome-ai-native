@@ -4,17 +4,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Awesome AI Native — Curated resources for building AI Native products</title>
-    <meta name="description" content="A curated, opinionated collection of the best resources for understanding and building AI Native products, systems, and teams." />
+    <meta name="description" content="A curated, opinionated collection of the best resources for understanding and building AI Native products, systems, and teams. 97 hand-picked resources across 17 categories." />
+    <meta name="theme-color" content="#07080c" />
     <meta property="og:title" content="Awesome AI Native" />
     <meta property="og:description" content="The best resources for understanding and building AI Native products, systems, and teams." />
     <meta property="og:type" content="website" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%237c93ff'/%3E%3C/svg%3E" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c93ff'/%3E%3Cstop offset='1' stop-color='%234be3c0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%2307080c'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="assets/styles.css" />
   </head>
   <body>
+    <div class="aurora" aria-hidden="true"></div>
+
     <header class="site">
       <div class="wrap nav">
-        <a class="brand" href="#top"><span class="dot"></span> Awesome AI Native</a>
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <defs>
+              <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#7c93ff" /><stop offset="1" stop-color="#4be3c0" />
+              </linearGradient>
+            </defs>
+            <circle cx="16" cy="16" r="14" fill="url(#bg)" />
+            <circle cx="16" cy="16" r="5" fill="var(--bg)" />
+            <circle cx="16" cy="3.5" r="2.2" fill="url(#bg)" />
+            <circle cx="28.5" cy="16" r="2.2" fill="url(#bg)" />
+            <circle cx="16" cy="28.5" r="2.2" fill="url(#bg)" />
+            <circle cx="3.5" cy="16" r="2.2" fill="url(#bg)" />
+          </svg>
+          Awesome AI Native
+        </a>
         <span class="spacer"></span>
         <div class="lang-toggle" role="group" aria-label="Language">
           <button data-lang="en">EN</button>
@@ -24,21 +46,26 @@
       </div>
     </header>
 
-    <div id="app">
-      <a id="top"></a>
-      <section class="hero wrap" id="hero"></section>
+    <a id="top"></a>
+    <section class="hero wrap" id="hero"></section>
 
-      <div class="controls">
-        <div class="wrap">
-          <input id="search" class="search" type="search" autocomplete="off" aria-label="Search" />
-          <div id="chips" class="chips"></div>
+    <div class="controls">
+      <div class="wrap">
+        <div class="search-wrap">
+          <input id="search" class="search" type="search" autocomplete="off" spellcheck="false" aria-label="Search resources" />
+          <span class="search-kbd"><kbd>/</kbd></span>
         </div>
+        <div id="chips" class="chips"></div>
       </div>
+    </div>
 
-      <main class="wrap" id="cats"></main>
+    <div class="layout wrap">
+      <aside class="sidebar"><nav id="sidenav" aria-label="Categories"></nav></aside>
+      <main id="cats"></main>
     </div>
 
     <footer class="site" id="footer"></footer>
+    <button id="totop" class="totop" aria-label="Back to top">↑</button>
 
     <script src="assets/data.js"></script>
     <script src="assets/app.js"></script>

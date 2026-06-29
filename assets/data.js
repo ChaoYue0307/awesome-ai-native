@@ -4,7 +4,7 @@ window.AAN_DATA = {
     "title": "Awesome AI Native",
     "tagline": "A curated, opinionated collection of the best resources for understanding and building AI Native products, systems, and teams.",
     "tagline_zh": "一份有观点的精选集,帮助你理解和构建 AI Native(AI 原生)的产品、系统与团队。",
-    "repo": "https://github.com/USERNAME/awesome-ai-native",
+    "repo": "https://github.com/ChaoYue0307/awesome-ai-native",
     "intro": "**AI Native** describes products, systems, and organizations designed from the ground up around AI — especially large language models — as a **core building block** rather than a bolt-on feature.",
     "intro_zh": "**AI Native** 指从底层就把 AI(尤其是大语言模型)当作**核心构建模块**来设计的产品、系统与组织,而不是事后加上去的功能点缀。",
     "comparison": {
@@ -117,6 +117,13 @@ window.AAN_DATA = {
           "author": "Rich Sutton",
           "note": "Why general methods that leverage compute beat hand-crafted knowledge — the intellectual backbone of the AI-native bet.",
           "note_zh": "为什么靠算力的通用方法终将胜过手工知识——AI 原生这一赌注的思想根基。"
+        },
+        {
+          "title": "Generative AI Exists Because of the Transformer",
+          "url": "https://ig.ft.com/generative-ai/",
+          "author": "Financial Times",
+          "note": "A gorgeous visual explainer of how transformers actually work — the best non-technical intro.",
+          "note_zh": "极其精美的可视化讲解,说明 Transformer 究竟如何工作——最好的非技术入门。"
         }
       ]
     },
@@ -235,6 +242,20 @@ window.AAN_DATA = {
           "author": "CrewAI",
           "note": "Framework for orchestrating role-playing, collaborative agent crews.",
           "note_zh": "编排\"角色扮演\"协作 Agent 团队的框架。"
+        },
+        {
+          "title": "smolagents",
+          "url": "https://github.com/huggingface/smolagents",
+          "author": "Hugging Face",
+          "note": "A minimal library for building agents that 'think in code' — tiny and readable.",
+          "note_zh": "构建\"用代码思考\"的 Agent 的极简库——小而易读。"
+        },
+        {
+          "title": "Pydantic AI",
+          "url": "https://ai.pydantic.dev/",
+          "author": "Pydantic",
+          "note": "Type-safe agent framework from the Pydantic team; strong structured outputs.",
+          "note_zh": "Pydantic 团队出品的类型安全 Agent 框架,结构化输出能力强。"
         }
       ]
     },
@@ -287,6 +308,13 @@ window.AAN_DATA = {
           "author": "Pinecone",
           "note": "High-quality tutorials on embeddings, vector search, and RAG.",
           "note_zh": "关于嵌入、向量检索与 RAG 的高质量教程。"
+        },
+        {
+          "title": "Introducing Contextual Retrieval",
+          "url": "https://www.anthropic.com/news/contextual-retrieval",
+          "author": "Anthropic",
+          "note": "A simple technique that dramatically cuts retrieval failures — practical and benchmarked.",
+          "note_zh": "一个能大幅降低检索失败率的简单技术——务实且有基准。"
         }
       ]
     },
@@ -332,6 +360,13 @@ window.AAN_DATA = {
           "author": "LMSYS",
           "note": "Crowdsourced, head-to-head model rankings via blind human preference votes.",
           "note_zh": "通过盲测人类偏好投票得到的众包模型对战排行。"
+        },
+        {
+          "title": "Inspect",
+          "url": "https://inspect.aisi.org.uk/",
+          "author": "UK AI Safety Institute",
+          "note": "A serious, open-source framework for evaluating LLMs, built for rigor.",
+          "note_zh": "严谨、开源的 LLM 评估框架,为可靠性而生。"
         }
       ]
     },
@@ -436,6 +471,13 @@ window.AAN_DATA = {
           "author": "Ollama",
           "note": "Run open-weight LLMs locally with a single command.",
           "note_zh": "一条命令在本地运行开源权重 LLM。"
+        },
+        {
+          "title": "Pydantic",
+          "url": "https://docs.pydantic.dev/",
+          "author": "Pydantic",
+          "note": "The data-validation backbone behind reliable structured LLM I/O in Python.",
+          "note_zh": "支撑 Python 中可靠结构化 LLM 输入输出的数据校验基石。"
         }
       ]
     },
@@ -547,6 +589,27 @@ window.AAN_DATA = {
           "author": "Harvey",
           "note": "AI Native product for legal work — a vertical teardown candidate.",
           "note_zh": "面向法律工作的 AI Native 产品——垂直拆解候选。"
+        },
+        {
+          "title": "Notion AI",
+          "url": "https://www.notion.com/product/ai",
+          "author": "Notion",
+          "note": "AI woven through a productivity suite rather than bolted on a sidebar.",
+          "note_zh": "把 AI 织进整个生产力套件,而非塞进侧边栏。"
+        },
+        {
+          "title": "Replit Agent",
+          "url": "https://replit.com/",
+          "author": "Replit",
+          "note": "Build and deploy full apps from a prompt, entirely in the browser.",
+          "note_zh": "在浏览器里从一句话构建并部署完整应用。"
+        },
+        {
+          "title": "Granola",
+          "url": "https://www.granola.ai/",
+          "author": "Granola",
+          "note": "An AI notepad for meetings — a clean example of an AI-native productivity tool.",
+          "note_zh": "面向会议的 AI 笔记本——AI 原生生产力工具的清爽范例。"
         }
       ]
     },
@@ -585,6 +648,13 @@ window.AAN_DATA = {
           "author": "Yan, Bornstein, Husain et al.",
           "note": "Hard-won tactical, operational, and strategic lessons from shipping LLM products.",
           "note_zh": "把 LLM 产品做出来过程中得来的战术、运营与战略经验。"
+        },
+        {
+          "title": "Aider",
+          "url": "https://aider.chat/",
+          "author": "Paul Gauthier",
+          "note": "AI pair programming in your terminal, with deep git integration.",
+          "note_zh": "终端里的 AI 结对编程,深度集成 git。"
         }
       ]
     },
@@ -668,6 +738,151 @@ window.AAN_DATA = {
           "author": "Andrew Ng / DeepLearning.AI",
           "note": "Weekly, accessible roundup of what matters in AI.",
           "note_zh": "每周一期、通俗易懂的 AI 要闻梳理。"
+        },
+        {
+          "title": "Last Week in AI",
+          "url": "https://lastweekin.ai/",
+          "author": "Last Week in AI",
+          "note": "A reliable weekly digest of the most important AI news and research.",
+          "note_zh": "可靠的每周一期 AI 要闻与研究摘要。"
+        }
+      ]
+    },
+    {
+      "id": "ux",
+      "emoji": "🎨",
+      "name": "AI UX & Interface Patterns",
+      "name_zh": "AI 体验与界面模式",
+      "description": "Designing for probabilistic, generative, intent-driven products.",
+      "description_zh": "为概率性、生成式、意图驱动的产品做设计。",
+      "entries": [
+        {
+          "title": "Shape of AI",
+          "url": "https://www.shapeof.ai/",
+          "author": "Emily Campbell",
+          "note": "A pattern library of UX patterns for AI products — wayfinders, trust, governors, and more.",
+          "note_zh": "面向 AI 产品的 UX 模式库——引导、信任、约束等模式。"
+        },
+        {
+          "title": "NN/g: AI",
+          "url": "https://www.nngroup.com/topic/ai/",
+          "author": "Nielsen Norman Group",
+          "note": "Research-grounded UX guidance for generative AI and chat interfaces.",
+          "note_zh": "基于研究的生成式 AI 与对话界面 UX 指南。"
+        },
+        {
+          "title": "Generative UI (Vercel AI SDK)",
+          "url": "https://sdk.vercel.ai/docs/ai-sdk-rsc/generative-ui-state",
+          "author": "Vercel",
+          "note": "How to stream model-generated React components as the interface itself.",
+          "note_zh": "如何把模型生成的 React 组件作为界面本身进行流式渲染。"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "emoji": "🛡️",
+      "name": "Safety, Security & Governance",
+      "name_zh": "安全与治理",
+      "description": "Building responsibly: threats, alignment, and policy.",
+      "description_zh": "负责任地构建:威胁、对齐与政策。",
+      "entries": [
+        {
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+          "author": "OWASP",
+          "note": "The canonical security checklist for LLM apps — prompt injection, data leakage, and more.",
+          "note_zh": "LLM 应用的权威安全清单——提示注入、数据泄露等。"
+        },
+        {
+          "title": "Prompt Injection (series)",
+          "url": "https://simonwillison.net/series/prompt-injection/",
+          "author": "Simon Willison",
+          "note": "The definitive running coverage of prompt injection — the field's hardest unsolved security problem.",
+          "note_zh": "关于提示注入最权威的持续报道——该领域最棘手的未解安全难题。"
+        },
+        {
+          "title": "NIST AI Risk Management Framework",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "author": "NIST",
+          "note": "A widely-referenced framework for managing AI risk across the lifecycle.",
+          "note_zh": "被广泛引用的全生命周期 AI 风险管理框架。"
+        },
+        {
+          "title": "Core Views on AI Safety",
+          "url": "https://www.anthropic.com/news/core-views-on-ai-safety",
+          "author": "Anthropic",
+          "note": "A clear articulation of why and how to take frontier-model safety seriously.",
+          "note_zh": "清晰阐述为何以及如何认真对待前沿模型安全。"
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "emoji": "🔭",
+      "name": "Observability & LLMOps",
+      "name_zh": "可观测性与 LLMOps",
+      "description": "Tracing, monitoring, and operating LLM systems in production.",
+      "description_zh": "在生产中追踪、监控并运维 LLM 系统。",
+      "entries": [
+        {
+          "title": "LangSmith",
+          "url": "https://www.langchain.com/langsmith",
+          "author": "LangChain",
+          "note": "Tracing, evaluation, and monitoring for LLM apps — framework-agnostic.",
+          "note_zh": "面向 LLM 应用的追踪、评估与监控,框架无关。"
+        },
+        {
+          "title": "Langfuse",
+          "url": "https://langfuse.com/",
+          "author": "Langfuse",
+          "note": "Open-source LLM engineering platform: tracing, evals, prompt management.",
+          "note_zh": "开源 LLM 工程平台:追踪、评估、提示管理。"
+        },
+        {
+          "title": "Helicone",
+          "url": "https://www.helicone.ai/",
+          "author": "Helicone",
+          "note": "Drop-in observability and cost monitoring via a proxy.",
+          "note_zh": "通过代理即插即用的可观测性与成本监控。"
+        }
+      ]
+    },
+    {
+      "id": "open-models",
+      "emoji": "🧬",
+      "name": "Open Models & Fine-tuning",
+      "name_zh": "开源模型与微调",
+      "description": "Owning your weights: open models and adapting them.",
+      "description_zh": "掌握自己的权重:开源模型与微调。",
+      "entries": [
+        {
+          "title": "Llama",
+          "url": "https://www.llama.com/",
+          "author": "Meta",
+          "note": "The open-weight model family that catalyzed the local/open ecosystem.",
+          "note_zh": "催化本地/开源生态的开源权重模型族。"
+        },
+        {
+          "title": "Mistral AI",
+          "url": "https://mistral.ai/",
+          "author": "Mistral",
+          "note": "Efficient open-weight European models with strong performance-per-parameter.",
+          "note_zh": "高效的欧洲开源权重模型,单位参数性能强。"
+        },
+        {
+          "title": "Unsloth",
+          "url": "https://unsloth.ai/",
+          "author": "Unsloth",
+          "note": "Fine-tune open LLMs 2x faster with far less memory.",
+          "note_zh": "以 2 倍速度、远更低显存微调开源 LLM。"
+        },
+        {
+          "title": "QLoRA",
+          "url": "https://arxiv.org/abs/2305.14314",
+          "author": "Dettmers et al.",
+          "note": "Fine-tune large models on a single GPU via 4-bit quantization — a democratizing result.",
+          "note_zh": "通过 4-bit 量化在单张 GPU 上微调大模型——具普惠意义的成果。"
         }
       ]
     },

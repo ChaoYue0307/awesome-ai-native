@@ -40,6 +40,10 @@ For the full conceptual breakdown, see **[docs/concepts.md](docs/concepts.md)**.
 - [🎓 AI Native Development](#ai-native-development)
 - [📚 Papers & Deep Reads](#papers-deep-reads)
 - [🎙️ Talks, Podcasts & Newsletters](#talks-podcasts-newsletters)
+- [🎨 AI UX & Interface Patterns](#ai-ux-interface-patterns)
+- [🛡️ Safety, Security & Governance](#safety-security-governance)
+- [🔭 Observability & LLMOps](#observability-llmops)
+- [🧬 Open Models & Fine-tuning](#open-models-fine-tuning)
 - [🧑‍🏫 Courses & Learning](#courses-learning)
 
 ---
@@ -53,6 +57,7 @@ The mental models. Start here if the term is new to you.
 - **[Software Is Changing (Again) — "Software 3.0"](https://www.youtube.com/watch?v=LCEmiRjPEtQ)** — Andrej Karpathy. LLMs as a new programmable layer; "the hottest new programming language is English."
 - **[Emerging Architectures for LLM Applications](https://a16z.com/emerging-architectures-for-llm-applications/)** — a16z. A widely-cited reference architecture for the LLM app stack (orchestration, retrieval, tools).
 - **[The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)** — Rich Sutton. Why general methods that leverage compute beat hand-crafted knowledge — the intellectual backbone of the AI-native bet.
+- **[Generative AI Exists Because of the Transformer](https://ig.ft.com/generative-ai/)** — Financial Times. A gorgeous visual explainer of how transformers actually work — the best non-technical intro.
 
 ## 🏗️ Architecture & Patterns
 
@@ -77,6 +82,8 @@ Systems that plan, call tools, observe results, and iterate.
 - **[LangGraph](https://www.langchain.com/langgraph)** — LangChain. Low-level orchestration framework for stateful, multi-actor agent workflows as graphs.
 - **[OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)** — OpenAI. Lightweight framework for multi-agent workflows with handoffs and guardrails.
 - **[CrewAI](https://www.crewai.com/)** — CrewAI. Framework for orchestrating role-playing, collaborative agent crews.
+- **[smolagents](https://github.com/huggingface/smolagents)** — Hugging Face. A minimal library for building agents that 'think in code' — tiny and readable.
+- **[Pydantic AI](https://ai.pydantic.dev/)** — Pydantic. Type-safe agent framework from the Pydantic team; strong structured outputs.
 
 ## 🧩 Context Engineering, RAG & Memory
 
@@ -88,6 +95,7 @@ Often the real determinant of quality isn't the model — it's what you feed it.
 - **[LlamaIndex](https://www.llamaindex.ai/)** — LlamaIndex. Data framework for connecting LLMs to your data; strong RAG primitives.
 - **[Chroma](https://www.trychroma.com/)** — Chroma. Open-source embedding database for building retrieval into apps.
 - **[Pinecone Learn](https://www.pinecone.io/learn/)** — Pinecone. High-quality tutorials on embeddings, vector search, and RAG.
+- **[Introducing Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval)** — Anthropic. A simple technique that dramatically cuts retrieval failures — practical and benchmarked.
 
 ## 📊 Evaluation & Reliability
 
@@ -98,6 +106,7 @@ Because output is probabilistic, evaluation is not optional.
 - **[Ragas](https://github.com/explodinggradients/ragas)** — Exploding Gradients. Metrics and tooling specifically for evaluating RAG pipelines.
 - **[promptfoo](https://www.promptfoo.dev/)** — promptfoo. Open-source tool for testing and red-teaming prompts and LLM apps.
 - **[LMSYS Chatbot Arena](https://lmarena.ai/)** — LMSYS. Crowdsourced, head-to-head model rankings via blind human preference votes.
+- **[Inspect](https://inspect.aisi.org.uk/)** — UK AI Safety Institute. A serious, open-source framework for evaluating LLMs, built for rigor.
 
 ## ✍️ Prompting & Reasoning
 
@@ -120,6 +129,7 @@ What you build with.
 - **[Instructor](https://python.useinstructor.com/)** — Jason Liu. Structured outputs from LLMs via Pydantic — reliable JSON, every time.
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — BerriAI. One OpenAI-compatible interface to 100+ model providers.
 - **[Ollama](https://ollama.com/)** — Ollama. Run open-weight LLMs locally with a single command.
+- **[Pydantic](https://docs.pydantic.dev/)** — Pydantic. The data-validation backbone behind reliable structured LLM I/O in Python.
 
 ## 🧠 Models & APIs
 
@@ -143,6 +153,9 @@ Real products examined for what makes them native. Teardowns especially welcome.
 - **[GitHub Copilot](https://github.com/features/copilot)** — GitHub. The product that mainstreamed AI pair-programming.
 - **[Devin](https://www.cognition.ai/)** — Cognition. An autonomous software engineer agent.
 - **[Harvey](https://www.harvey.ai/)** — Harvey. AI Native product for legal work — a vertical teardown candidate.
+- **[Notion AI](https://www.notion.com/product/ai)** — Notion. AI woven through a productivity suite rather than bolted on a sidebar.
+- **[Replit Agent](https://replit.com/)** — Replit. Build and deploy full apps from a prompt, entirely in the browser.
+- **[Granola](https://www.granola.ai/)** — Granola. An AI notepad for meetings — a clean example of an AI-native productivity tool.
 
 ## 🎓 AI Native Development
 
@@ -152,6 +165,7 @@ Building software the AI Native way — prompts, evals, and context as first-cla
 - **[Simon Willison's Weblog](https://simonwillison.net/)** — Simon Willison. The best running commentary on practical LLM application development.
 - **[The Rise of the AI Engineer](https://www.latent.space/p/ai-engineer)** — swyx / Latent Space. The essay that named the AI Engineer role and its emerging discipline.
 - **[What We Learned Building with LLMs (Part 1)](https://applied-llms.org/)** — Yan, Bornstein, Husain et al. Hard-won tactical, operational, and strategic lessons from shipping LLM products.
+- **[Aider](https://aider.chat/)** — Paul Gauthier. AI pair programming in your terminal, with deep git integration.
 
 ## 📚 Papers & Deep Reads
 
@@ -171,6 +185,41 @@ Stay current.
 - **[Dwarkesh Podcast](https://www.dwarkesh.com/)** — Dwarkesh Patel. Long-form, unusually deep interviews with AI researchers and thinkers.
 - **[AI Engineer](https://www.ai.engineer/)** — AI Engineer. The conference and community for the emerging AI Engineer discipline; talks are on YouTube.
 - **[The Batch](https://www.deeplearning.ai/the-batch/)** — Andrew Ng / DeepLearning.AI. Weekly, accessible roundup of what matters in AI.
+- **[Last Week in AI](https://lastweekin.ai/)** — Last Week in AI. A reliable weekly digest of the most important AI news and research.
+
+## 🎨 AI UX & Interface Patterns
+
+Designing for probabilistic, generative, intent-driven products.
+
+- **[Shape of AI](https://www.shapeof.ai/)** — Emily Campbell. A pattern library of UX patterns for AI products — wayfinders, trust, governors, and more.
+- **[NN/g: AI](https://www.nngroup.com/topic/ai/)** — Nielsen Norman Group. Research-grounded UX guidance for generative AI and chat interfaces.
+- **[Generative UI (Vercel AI SDK)](https://sdk.vercel.ai/docs/ai-sdk-rsc/generative-ui-state)** — Vercel. How to stream model-generated React components as the interface itself.
+
+## 🛡️ Safety, Security & Governance
+
+Building responsibly: threats, alignment, and policy.
+
+- **[OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)** — OWASP. The canonical security checklist for LLM apps — prompt injection, data leakage, and more.
+- **[Prompt Injection (series)](https://simonwillison.net/series/prompt-injection/)** — Simon Willison. The definitive running coverage of prompt injection — the field's hardest unsolved security problem.
+- **[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)** — NIST. A widely-referenced framework for managing AI risk across the lifecycle.
+- **[Core Views on AI Safety](https://www.anthropic.com/news/core-views-on-ai-safety)** — Anthropic. A clear articulation of why and how to take frontier-model safety seriously.
+
+## 🔭 Observability & LLMOps
+
+Tracing, monitoring, and operating LLM systems in production.
+
+- **[LangSmith](https://www.langchain.com/langsmith)** — LangChain. Tracing, evaluation, and monitoring for LLM apps — framework-agnostic.
+- **[Langfuse](https://langfuse.com/)** — Langfuse. Open-source LLM engineering platform: tracing, evals, prompt management.
+- **[Helicone](https://www.helicone.ai/)** — Helicone. Drop-in observability and cost monitoring via a proxy.
+
+## 🧬 Open Models & Fine-tuning
+
+Owning your weights: open models and adapting them.
+
+- **[Llama](https://www.llama.com/)** — Meta. The open-weight model family that catalyzed the local/open ecosystem.
+- **[Mistral AI](https://mistral.ai/)** — Mistral. Efficient open-weight European models with strong performance-per-parameter.
+- **[Unsloth](https://unsloth.ai/)** — Unsloth. Fine-tune open LLMs 2x faster with far less memory.
+- **[QLoRA](https://arxiv.org/abs/2305.14314)** — Dettmers et al. Fine-tune large models on a single GPU via 4-bit quantization — a democratizing result.
 
 ## 🧑‍🏫 Courses & Learning
 

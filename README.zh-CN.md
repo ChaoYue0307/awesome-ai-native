@@ -40,6 +40,10 @@
 - [🎓 AI Native 开发实践](#ai-native-开发实践)
 - [📚 论文与深读](#论文与深读)
 - [🎙️ 演讲、播客与简报](#演讲播客与简报)
+- [🎨 AI 体验与界面模式](#ai-体验与界面模式)
+- [🛡️ 安全与治理](#安全与治理)
+- [🔭 可观测性与 LLMOps](#可观测性与-llmops)
+- [🧬 开源模型与微调](#开源模型与微调)
 - [🧑‍🏫 课程与学习](#课程与学习)
 
 ---
@@ -53,6 +57,7 @@
 - **[Software Is Changing (Again) — "Software 3.0"](https://www.youtube.com/watch?v=LCEmiRjPEtQ)** — Andrej Karpathy. 把 LLM 看作新的可编程层;"最热门的新编程语言是英语。"
 - **[Emerging Architectures for LLM Applications](https://a16z.com/emerging-architectures-for-llm-applications/)** — a16z. 被广泛引用的 LLM 应用栈参考架构(编排、检索、工具)。
 - **[The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)** — Rich Sutton. 为什么靠算力的通用方法终将胜过手工知识——AI 原生这一赌注的思想根基。
+- **[Generative AI Exists Because of the Transformer](https://ig.ft.com/generative-ai/)** — Financial Times. 极其精美的可视化讲解,说明 Transformer 究竟如何工作——最好的非技术入门。
 
 ## 🏗️ 架构与模式
 
@@ -77,6 +82,8 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[LangGraph](https://www.langchain.com/langgraph)** — LangChain. 用于有状态、多角色 Agent 工作流的底层编排框架(以图建模)。
 - **[OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)** — OpenAI. 用于多智能体工作流的轻量框架,支持交接与护栏。
 - **[CrewAI](https://www.crewai.com/)** — CrewAI. 编排"角色扮演"协作 Agent 团队的框架。
+- **[smolagents](https://github.com/huggingface/smolagents)** — Hugging Face. 构建"用代码思考"的 Agent 的极简库——小而易读。
+- **[Pydantic AI](https://ai.pydantic.dev/)** — Pydantic. Pydantic 团队出品的类型安全 Agent 框架,结构化输出能力强。
 
 ## 🧩 上下文工程、RAG 与记忆
 
@@ -88,6 +95,7 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[LlamaIndex](https://www.llamaindex.ai/)** — LlamaIndex. 连接 LLM 与你的数据的框架,RAG 原语强大。
 - **[Chroma](https://www.trychroma.com/)** — Chroma. 开源向量数据库,把检索能力嵌入应用。
 - **[Pinecone Learn](https://www.pinecone.io/learn/)** — Pinecone. 关于嵌入、向量检索与 RAG 的高质量教程。
+- **[Introducing Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval)** — Anthropic. 一个能大幅降低检索失败率的简单技术——务实且有基准。
 
 ## 📊 评估与可靠性
 
@@ -98,6 +106,7 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[Ragas](https://github.com/explodinggradients/ragas)** — Exploding Gradients. 专门评估 RAG 流水线的指标与工具。
 - **[promptfoo](https://www.promptfoo.dev/)** — promptfoo. 测试与红队评估 prompt 和 LLM 应用的开源工具。
 - **[LMSYS Chatbot Arena](https://lmarena.ai/)** — LMSYS. 通过盲测人类偏好投票得到的众包模型对战排行。
+- **[Inspect](https://inspect.aisi.org.uk/)** — UK AI Safety Institute. 严谨、开源的 LLM 评估框架,为可靠性而生。
 
 ## ✍️ 提示与推理
 
@@ -120,6 +129,7 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[Instructor](https://python.useinstructor.com/)** — Jason Liu. 用 Pydantic 从 LLM 拿结构化输出——稳定的 JSON。
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — BerriAI. 用一套 OpenAI 兼容接口调用 100+ 模型厂商。
 - **[Ollama](https://ollama.com/)** — Ollama. 一条命令在本地运行开源权重 LLM。
+- **[Pydantic](https://docs.pydantic.dev/)** — Pydantic. 支撑 Python 中可靠结构化 LLM 输入输出的数据校验基石。
 
 ## 🧠 模型与 API
 
@@ -143,6 +153,9 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[GitHub Copilot](https://github.com/features/copilot)** — GitHub. 让 AI 结对编程走向主流的产品。
 - **[Devin](https://www.cognition.ai/)** — Cognition. 自主软件工程师 Agent。
 - **[Harvey](https://www.harvey.ai/)** — Harvey. 面向法律工作的 AI Native 产品——垂直拆解候选。
+- **[Notion AI](https://www.notion.com/product/ai)** — Notion. 把 AI 织进整个生产力套件,而非塞进侧边栏。
+- **[Replit Agent](https://replit.com/)** — Replit. 在浏览器里从一句话构建并部署完整应用。
+- **[Granola](https://www.granola.ai/)** — Granola. 面向会议的 AI 笔记本——AI 原生生产力工具的清爽范例。
 
 ## 🎓 AI Native 开发实践
 
@@ -152,6 +165,7 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[Simon Willison's Weblog](https://simonwillison.net/)** — Simon Willison. 关于 LLM 应用实战开发的最佳持续评论。
 - **[The Rise of the AI Engineer](https://www.latent.space/p/ai-engineer)** — swyx / Latent Space. 为"AI 工程师"这一角色命名并定义其新兴学科的文章。
 - **[What We Learned Building with LLMs (Part 1)](https://applied-llms.org/)** — Yan, Bornstein, Husain et al. 把 LLM 产品做出来过程中得来的战术、运营与战略经验。
+- **[Aider](https://aider.chat/)** — Paul Gauthier. 终端里的 AI 结对编程,深度集成 git。
 
 ## 📚 论文与深读
 
@@ -171,6 +185,41 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 - **[Dwarkesh Podcast](https://www.dwarkesh.com/)** — Dwarkesh Patel. 与 AI 研究者和思想者的长篇深度访谈。
 - **[AI Engineer](https://www.ai.engineer/)** — AI Engineer. 面向新兴"AI 工程师"学科的大会与社区,演讲在 YouTube 上。
 - **[The Batch](https://www.deeplearning.ai/the-batch/)** — Andrew Ng / DeepLearning.AI. 每周一期、通俗易懂的 AI 要闻梳理。
+- **[Last Week in AI](https://lastweekin.ai/)** — Last Week in AI. 可靠的每周一期 AI 要闻与研究摘要。
+
+## 🎨 AI 体验与界面模式
+
+为概率性、生成式、意图驱动的产品做设计。
+
+- **[Shape of AI](https://www.shapeof.ai/)** — Emily Campbell. 面向 AI 产品的 UX 模式库——引导、信任、约束等模式。
+- **[NN/g: AI](https://www.nngroup.com/topic/ai/)** — Nielsen Norman Group. 基于研究的生成式 AI 与对话界面 UX 指南。
+- **[Generative UI (Vercel AI SDK)](https://sdk.vercel.ai/docs/ai-sdk-rsc/generative-ui-state)** — Vercel. 如何把模型生成的 React 组件作为界面本身进行流式渲染。
+
+## 🛡️ 安全与治理
+
+负责任地构建:威胁、对齐与政策。
+
+- **[OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)** — OWASP. LLM 应用的权威安全清单——提示注入、数据泄露等。
+- **[Prompt Injection (series)](https://simonwillison.net/series/prompt-injection/)** — Simon Willison. 关于提示注入最权威的持续报道——该领域最棘手的未解安全难题。
+- **[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)** — NIST. 被广泛引用的全生命周期 AI 风险管理框架。
+- **[Core Views on AI Safety](https://www.anthropic.com/news/core-views-on-ai-safety)** — Anthropic. 清晰阐述为何以及如何认真对待前沿模型安全。
+
+## 🔭 可观测性与 LLMOps
+
+在生产中追踪、监控并运维 LLM 系统。
+
+- **[LangSmith](https://www.langchain.com/langsmith)** — LangChain. 面向 LLM 应用的追踪、评估与监控,框架无关。
+- **[Langfuse](https://langfuse.com/)** — Langfuse. 开源 LLM 工程平台:追踪、评估、提示管理。
+- **[Helicone](https://www.helicone.ai/)** — Helicone. 通过代理即插即用的可观测性与成本监控。
+
+## 🧬 开源模型与微调
+
+掌握自己的权重:开源模型与微调。
+
+- **[Llama](https://www.llama.com/)** — Meta. 催化本地/开源生态的开源权重模型族。
+- **[Mistral AI](https://mistral.ai/)** — Mistral. 高效的欧洲开源权重模型,单位参数性能强。
+- **[Unsloth](https://unsloth.ai/)** — Unsloth. 以 2 倍速度、远更低显存微调开源 LLM。
+- **[QLoRA](https://arxiv.org/abs/2305.14314)** — Dettmers et al. 通过 4-bit 量化在单张 GPU 上微调大模型——具普惠意义的成果。
 
 ## 🧑‍🏫 课程与学习
 
