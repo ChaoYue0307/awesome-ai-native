@@ -214,13 +214,14 @@ main#cats { min-width: 0; }
 .card {
   position: relative; display: flex; flex-direction: column; gap: 7px;
   border: 1px solid var(--border); background: var(--card); border-radius: var(--radius);
-  padding: 18px 18px 17px; overflow: hidden;
+  padding: 18px 18px 17px; overflow: hidden; cursor: pointer;
   transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), box-shadow 0.2s var(--ease), background 0.2s var(--ease);
 }
 .card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--cat); opacity: 0; transition: opacity 0.2s var(--ease); }
 .card:hover { transform: translateY(-3px); background: var(--card-hover); border-color: color-mix(in srgb, var(--cat) 45%, var(--border)); box-shadow: var(--shadow-glow); }
 .card:hover::before { opacity: 1; }
-.card .title { font-weight: 700; font-size: 15.5px; color: var(--text); letter-spacing: -0.01em; line-height: 1.35; padding-right: 18px; }
+.card .title { display: block; font-weight: 700; font-size: 15.5px; color: var(--text); letter-spacing: -0.01em; line-height: 1.35; padding-right: 18px; }
+a.title:hover { text-decoration: none; }
 .card:hover .title { color: var(--cat); }
 .card .author { font-size: 12px; color: color-mix(in srgb, var(--cat) 75%, var(--text-dim)); font-weight: 650; }
 .card .note { font-size: 13.5px; color: var(--text-dim); margin: 2px 0 0; }

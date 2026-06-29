@@ -154,10 +154,12 @@
     const ext = /^https?:/.test(e.url);
     const target = ext ? ' target="_blank" rel="noopener"' : "";
     const author = e.author ? `<span class="author">${highlight(e.author)}</span>` : "";
-    return `<a class="card reveal" href="${esc(e.url)}"${target}>
-        <span class="title">${highlight(e.title)}</span>${author}
+    // The card is a <div> (not a single big <a>) and the author/note live OUTSIDE
+    // the link, so external arXiv link-preview extensions can't blank the card.
+    return `<div class="card reveal" data-url="${esc(e.url)}"${ext ? ' data-ext="1"' : ""}>
+        <a class="title" href="${esc(e.url)}"${target}>${highlight(e.title)}</a>${author}
         <span class="note">${highlight(entryNote(e))}</span>
-        <span class="arrow">↗</span></a>`;
+        <span class="arrow" aria-hidden="true">↗</span></div>`;
   }
 
   function renderCats() {
@@ -201,6 +203,10 @@
   // Scroll reveal
   let revealObs;
   function observeReveal() {
+    if (!("IntersectionObserver" in window)) {
+      document.querySelectorAll(".reveal").forEach((n) => n.classList.add("in"));
+      return;
+    }
     if (revealObs) revealObs.disconnect();
     revealObs = new IntersectionObserver((es) => {
       es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); revealObs.unobserve(en.target); } });
@@ -240,6 +246,16 @@
     let deb;
     const search = $("#search");
     search.addEventListener("input", (ev) => { query = ev.target.value.trim(); clearTimeout(deb); deb = setTimeout(renderCats, 110); });
+
+    // Whole-card click (delegated). Real links inside still work natively.
+    $("#cats").addEventListener("click", (ev) => {
+      if (ev.target.closest("a")) return;
+      if (window.getSelection && String(window.getSelection())) return;
+      const card = ev.target.closest(".card");
+      if (!card || !card.dataset.url) return;
+      if (card.dataset.ext) window.open(card.dataset.url, "_blank", "noopener");
+      else location.href = card.dataset.url;
+    });
 
     // "/" focuses search, Esc clears
     document.addEventListener("keydown", (e) => {
