@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awesome AI Native — Curated resources for building AI Native products</title>
+    <meta name="description" content="A curated, opinionated collection of the best resources for understanding and building AI Native products, systems, and teams." />
+    <meta property="og:title" content="Awesome AI Native" />
+    <meta property="og:description" content="The best resources for understanding and building AI Native products, systems, and teams." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%237c93ff'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap nav">
+        <a class="brand" href="#top"><span class="dot"></span> Awesome AI Native</a>
+        <span class="spacer"></span>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button data-lang="en">EN</button>
+          <button data-lang="zh">中文</button>
+        </div>
+        <button id="theme-btn" class="icon-btn" aria-label="Toggle theme">☀️</button>
+      </div>
+    </header>
+
+    <div id="app">
+      <a id="top"></a>
+      <section class="hero wrap" id="hero"></section>
+
+      <div class="controls">
+        <div class="wrap">
+          <input id="search" class="search" type="search" autocomplete="off" aria-label="Search" />
+          <div id="chips" class="chips"></div>
+        </div>
+      </div>
+
+      <main class="wrap" id="cats"></main>
+    </div>
+
+    <footer class="site" id="footer"></footer>
+
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

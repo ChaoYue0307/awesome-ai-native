@@ -1,0 +1,16 @@
+{
+  "name": "awesome-ai-native",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A curated, opinionated collection of resources for building AI Native products, systems, and teams.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server 8000",
+    "dev": "node scripts/build.mjs && python3 -m http.server 8000"
+  },
+  "license": "CC0-1.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
