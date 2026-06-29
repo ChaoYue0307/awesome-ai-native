@@ -6,6 +6,8 @@
 
 **🌐 在线网页:** 打开 [`index.html`](index.html) 或部署到 GitHub Pages。
 
+**🤗 数据集:** 资源列表也发布为 [Hugging Face 数据集](https://huggingface.co/datasets/cy0307/awesome-ai-native)。
+
 ---
 
 ## 什么是 AI Native?

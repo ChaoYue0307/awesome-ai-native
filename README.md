@@ -6,6 +6,8 @@
 
 **🌐 Website:** open [`index.html`](index.html) locally or deploy it to GitHub Pages.
 
+**🤗 Dataset:** also published as a [Hugging Face dataset](https://huggingface.co/datasets/cy0307/awesome-ai-native).
+
 ---
 
 ## What is AI Native?

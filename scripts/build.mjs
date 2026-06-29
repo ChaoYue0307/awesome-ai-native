@@ -93,6 +93,11 @@ function buildReadme(zh) {
   const siteLine = zh
     ? "**🌐 在线网页:** 打开 [`index.html`](index.html) 或部署到 GitHub Pages。"
     : "**🌐 Website:** open [`index.html`](index.html) locally or deploy it to GitHub Pages.";
+  const dataLine = m.dataset
+    ? zh
+      ? `**🤗 数据集:** 资源列表也发布为 [Hugging Face 数据集](${m.dataset})。`
+      : `**🤗 Dataset:** also published as a [Hugging Face dataset](${m.dataset}).`
+    : "";
 
   const sections = renderSections(zh);
 
@@ -103,7 +108,7 @@ function buildReadme(zh) {
 ${langSwitcher(zh ? "zh" : "en")}
 
 ${siteLine}
-
+${dataLine ? "\n" + dataLine + "\n" : ""}
 ---
 
 ## ${whatHeading}
@@ -151,6 +156,97 @@ window.AAN_DATA = ${JSON.stringify(data, null, 2)};
 `;
 await writeFile(join(root, "assets", "data.js"), dataJs);
 
-const count = data.categories.reduce((n, c) => n + c.entries.length, 0);
-console.log(`✓ Generated README.md, README.zh-CN.md, assets/data.js`);
-console.log(`  ${data.categories.length} categories · ${count} resources`);
+// ---- Hugging Face dataset artifacts ----
+// Flatten resources into one row each, ordered by group then category.
+const repoBlob = data.meta.repo.replace(/\/$/, "") + "/blob/main/";
+const rows = [];
+for (const g of data.meta.groups) {
+  for (const c of data.categories.filter((x) => x.group === g.id)) {
+    for (const e of c.entries) {
+      rows.push({
+        category: c.id,
+        category_name: c.name,
+        group: g.id,
+        group_name: g.name,
+        title: e.title,
+        url: /^https?:/.test(e.url) ? e.url : repoBlob + e.url,
+        author: e.author || "",
+        note: e.note,
+        note_zh: e.note_zh || "",
+      });
+    }
+  }
+}
+const jsonl = rows.map((r) => JSON.stringify(r)).join("\n") + "\n";
+await writeFile(join(root, "data", "dataset.jsonl"), jsonl);
+
+const count = rows.length;
+const nCats = data.categories.length;
+const nGroups = data.meta.groups.length;
+const datasetCard = `---
+license: cc0-1.0
+language:
+  - en
+  - zh
+pretty_name: Awesome AI Native
+size_categories:
+  - n<1K
+tags:
+  - ai-native
+  - llm
+  - agents
+  - rag
+  - awesome-list
+  - curated
+configs:
+  - config_name: default
+    data_files:
+      - split: train
+        path: resources.jsonl
+---
+
+# Awesome AI Native — Dataset
+
+A curated, structured dataset of **${count} resources** across **${nCats} categories** and **${nGroups} themes** for understanding and building **AI Native** products, systems, and teams — where large models are the foundation, not a feature.
+
+This is the machine-readable companion to the [Awesome AI Native](${data.meta.repo}) list and its [website](https://chaoyue0307.github.io/awesome-ai-native/).
+
+## Columns
+
+| Field | Description |
+|---|---|
+| \`category\` | Category id (e.g. \`agents\`, \`eval\`) |
+| \`category_name\` | Human-readable category name |
+| \`group\` | Theme id grouping related categories |
+| \`group_name\` | Human-readable theme (e.g. \`Building Blocks\`) |
+| \`title\` | Resource title |
+| \`url\` | Canonical link to the resource |
+| \`author\` | Author or organization |
+| \`note\` | One-line English description of why it matters |
+| \`note_zh\` | One-line Simplified Chinese description (may be empty) |
+
+## Usage
+
+\`\`\`python
+from datasets import load_dataset
+
+ds = load_dataset("cy0307/awesome-ai-native", split="train")
+print(ds[0])
+\`\`\`
+
+## Themes
+
+${data.meta.groups.map((g) => `- **${g.name}** — ${catsInGroup(g.id).map((c) => c.name).join(", ")}`).join("\n")}
+
+## Source & maintenance
+
+Generated from [\`data/resources.json\`](${data.meta.repo}/blob/main/data/resources.json) in the source repo via \`node scripts/build.mjs\`. To suggest a resource, open a PR there.
+
+## License
+
+[CC0 1.0](${data.meta.repo}/blob/main/LICENSE) — public domain. Links point to third-party resources owned by their respective authors.
+`;
+await writeFile(join(root, "data", "DATASET_CARD.md"), datasetCard);
+
+console.log(`✓ Generated README.md, README.zh-CN.md, assets/data.js, data/dataset.jsonl, data/DATASET_CARD.md`);
+console.log(`  ${nCats} categories · ${count} resources`);

@@ -5,6 +5,7 @@ window.AAN_DATA = {
     "tagline": "A curated, opinionated collection of the best resources for understanding and building AI Native products, systems, and teams.",
     "tagline_zh": "一份有观点的精选集,帮助你理解和构建 AI Native(AI 原生)的产品、系统与团队。",
     "repo": "https://github.com/ChaoYue0307/awesome-ai-native",
+    "dataset": "https://huggingface.co/datasets/cy0307/awesome-ai-native",
     "intro": "**AI Native** describes products, systems, and organizations designed from the ground up around AI — especially large language models — as a **core building block** rather than a bolt-on feature.",
     "intro_zh": "**AI Native** 指从底层就把 AI(尤其是大语言模型)当作**核心构建模块**来设计的产品、系统与组织,而不是事后加上去的功能点缀。",
     "groups": [
