@@ -1208,6 +1208,13 @@ window.AAN_DATA = {
       "description_zh": "保持更新。",
       "entries": [
         {
+          "title": "AI Weekly",
+          "url": "https://aiweekly.co/",
+          "author": "AI Weekly",
+          "note": "Tracks what AI experts read and share, then explains the models, agents, research, and policy that matter.",
+          "note_zh": "追踪 AI 专家正在阅读和分享的内容，并解读重要的模型、智能体、研究与政策。"
+        },
+        {
           "title": "Latent Space",
           "url": "https://www.latent.space/",
           "author": "swyx & Alessio",
