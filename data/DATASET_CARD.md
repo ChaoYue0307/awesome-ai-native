@@ -22,7 +22,7 @@ configs:
 
 # Awesome AI Native — Dataset
 
-A curated, structured dataset of **137 resources** across **18 categories** and **6 themes** for understanding and building **AI Native** products, systems, and teams — where large models are the foundation, not a feature.
+A curated, structured dataset of **138 resources** across **18 categories** and **6 themes** for understanding and building **AI Native** products, systems, and teams — where large models are the foundation, not a feature.
 
 This is the machine-readable companion to the [Awesome AI Native](https://github.com/ChaoYue0307/awesome-ai-native) list and its [website](https://chaoyue0307.github.io/awesome-ai-native/).
 

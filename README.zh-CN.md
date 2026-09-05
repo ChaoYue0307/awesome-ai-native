@@ -287,6 +287,7 @@ AI Native 系统到底怎么搭。完整目录见 docs/patterns.md。
 
 保持更新。
 
+- **[AI Weekly](https://aiweekly.co/)** — AI Weekly. 追踪 AI 专家正在阅读和分享的内容，并解读重要的模型、智能体、研究与政策。
 - **[Latent Space](https://www.latent.space/)** — swyx & Alessio. AI 工程师的标杆播客与简报。
 - **[One Useful Thing](https://www.oneusefulthing.org/)** — Ethan Mollick. 踏实、易懂地讲如何在工作与生活中真正用 AI。
 - **[Interconnects](https://www.interconnects.ai/)** — Nathan Lambert. 对模型训练、RLHF 与开源模型前沿的犀利分析。

@@ -360,6 +360,7 @@
       "description": "Stay current.",
       "description_zh": "保持更新。",
       "entries": [
+        { "title": "AI Weekly", "url": "https://aiweekly.co/", "author": "AI Weekly", "note": "Tracks what AI experts read and share, then explains the models, agents, research, and policy that matter.", "note_zh": "追踪 AI 专家正在阅读和分享的内容，并解读重要的模型、智能体、研究与政策。" },
         { "title": "Latent Space", "url": "https://www.latent.space/", "author": "swyx & Alessio", "note": "The podcast and newsletter of record for AI engineers.", "note_zh": "AI 工程师的标杆播客与简报。" },
         { "title": "One Useful Thing", "url": "https://www.oneusefulthing.org/", "author": "Ethan Mollick", "note": "Grounded, accessible writing on actually using AI in work and life.", "note_zh": "踏实、易懂地讲如何在工作与生活中真正用 AI。" },
         { "title": "Interconnects", "url": "https://www.interconnects.ai/", "author": "Nathan Lambert", "note": "Sharp analysis of model training, RLHF, and the open-model frontier.", "note_zh": "对模型训练、RLHF 与开源模型前沿的犀利分析。" },

@@ -287,6 +287,7 @@ Structured paths to go deeper.
 
 Stay current.
 
+- **[AI Weekly](https://aiweekly.co/)** — AI Weekly. Tracks what AI experts read and share, then explains the models, agents, research, and policy that matter.
 - **[Latent Space](https://www.latent.space/)** — swyx & Alessio. The podcast and newsletter of record for AI engineers.
 - **[One Useful Thing](https://www.oneusefulthing.org/)** — Ethan Mollick. Grounded, accessible writing on actually using AI in work and life.
 - **[Interconnects](https://www.interconnects.ai/)** — Nathan Lambert. Sharp analysis of model training, RLHF, and the open-model frontier.
